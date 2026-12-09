@@ -1,95 +1,87 @@
 # AidWise
 
-**Know what to do. Be ready to help.**
+First-aid guidance for students of the City College of Tagaytay (CCT).
 
-AidWise is a campus-focused first-aid mobile application developed for students of the City College of Tagaytay (CCT). It provides accessible first-aid learning materials, practical guidance for common injuries, and quick access to campus medical assistance.
+AidWise is a mobile application for learning basic first aid, finding guidance for common injuries, and accessing campus medical assistance. Built with Flutter, it provides offline first-aid guides and a conversational assistant.
 
-The application brings together an organized first-aid reference library and Mr. P. Wise, an offline, NLP-based conversational assistant. Its goal is to help students find relevant information, understand basic first-aid procedures, and recognize when professional medical assistance is necessary.
+[Website](https://shiruuukawa.github.io/AidWise-WEB-/) · [Download for Android](https://github.com/Shiruuukawa/AidWise-First-Aid-Guide-Mobile-Application-/releases)
 
-**Version:** 1.1.5 · **Platform:** Android · **Framework:** Flutter
+## Preview
 
-[Download APK / Releases](https://github.com/Shiruuukawa/AidWise-First-Aid-Guide-Mobile-Application-/releases) · [Project Website](https://shiruuukawa.github.io/AidWise-WEB-/)
+<p align="center">
+  <img src="docs/screenshots/home.jpg" width="23%" alt="Home">
+  <img src="docs/screenshots/chatbot.jpg" width="23%" alt="Mr. P. Wise">
+  <img src="docs/screenshots/first-aid-steps.jpg" width="23%" alt="First-aid guide">
+  <img src="docs/screenshots/emergency.jpg" width="23%" alt="Emergency">
+</p>
 
 ## Features
 
-- **First-aid guides:** Browse common injuries by body part, review symptoms, follow step-by-step instructions, and identify warning signs.
-- **Mr. P. Wise:** Ask first-aid questions in English, Filipino, or Taglish and receive responses based on the local AidWise knowledge base.
-- **Campus medical assistance:** Access school clinic details, emergency contacts, nearby medical facilities, and an interactive CCT campus map.
-- **Search and common injuries:** Find relevant guides using injury names or symptoms.
-- **Saved guides and first-aid kit:** Save useful guides and manage a personal first-aid kit checklist.
-- **Personalization:** Choose language and appearance preferences, manage chat history, and check for new releases.
+- Offline first-aid guides for common injuries
+- Mr. P. Wise, an NLP-based conversational assistant
+- English, Filipino and Taglish chat input
+- Campus clinic information, emergency contacts and campus map
+- Saved guides, first-aid kit checklist and appearance settings
 
 ## Mr. P. Wise
 
-Mr. P. Wise is an offline conversational assistant built using rule-based natural language processing (NLP). Unlike a general-purpose generative AI chatbot, it is designed to operate within the scope of AidWise's curated first-aid information and application-related knowledge.
+Mr. P. Wise uses rule-based natural language processing (NLP) to understand questions and follow-up messages. Its medical responses are restricted to AidWise's local first-aid knowledge base. The assistant is not a general-purpose generative AI and does not provide medical diagnoses.
 
-The assistant uses text normalization, intent recognition, keyword and entity matching, conversation context, and template-based responses to interpret questions. It retrieves relevant instructions from local JSON data and supports common spelling variations, informal expressions, and follow-up questions within the active conversation.
+Typed conversations work offline without external AI services. Voice input depends on device support. Filipino guide translations are still in progress.
 
-Its medical responses are restricted by design to the available AidWise knowledge base. Unrecognized or unrelated questions receive a clarification or a limited-scope response rather than an invented medical answer. The assistant does not diagnose conditions, prescribe medication, or replace a healthcare professional. Its understanding is limited by its recognition rules and stored information.
+## Device requirements
 
-Typed conversations and bundled first-aid guides work offline without a cloud AI service or API key. Voice input depends on the device's speech recognition support. External links and update checks require internet access.
+| Specification | Requirement |
+| :--- | :--- |
+| Device | Android smartphone or tablet |
+| Operating system | Android 7.0 or newer |
+| RAM | 3 GB recommended |
+| Available storage | 200 MB recommended |
+| Microphone | Optional, for voice input |
 
-## Application screenshots
+First-aid guides and typed conversations are available offline.
 
-| Home | Mr. P. Wise | Body parts | Injury selection |
-| :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/home.jpg" width="180" alt="AidWise home screen"> | <img src="docs/screenshots/chatbot.jpg" width="180" alt="Mr. P. Wise chatbot"> | <img src="docs/screenshots/body-parts.jpg" width="180" alt="Body part selection"> | <img src="docs/screenshots/injury-selection.jpg" width="180" alt="Injury selection"> |
+RAM and storage recommendations are estimates and are subject to device testing.
 
-| First-aid steps | Emergency | Campus map | Settings |
-| :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/first-aid-steps.jpg" width="180" alt="First-aid steps and warnings"> | <img src="docs/screenshots/emergency.jpg" width="180" alt="Campus medical assistance"> | <img src="docs/screenshots/campus-map.jpg" width="180" alt="CCT campus map"> | <img src="docs/screenshots/settings.jpg" width="180" alt="AidWise settings"> |
+## App updates
 
-## Technology
+AidWise includes a built-in update checker.
 
-| Technology | Purpose |
-| --- | --- |
-| Flutter | Mobile application development and interface |
-| Dart | Application logic and NLP processing |
-| JSON | Local first-aid information and conversational data |
-| Local storage | Preferences, saved guides, and chat history |
-| GitHub Releases | Application distribution and update checking |
+1. Open AidWise.
+2. Navigate to Settings > Development.
+3. Tap **Check for updates**.
+4. If a new version is available, tap **View releases**.
+5. Download and install the latest APK.
 
-## Installation
+An internet connection is required to check for updates.
 
-1. Visit the [GitHub Releases page](https://github.com/Shiruuukawa/AidWise-First-Aid-Guide-Mobile-Application-/releases).
-2. Select an available release and download its Android APK.
-3. Open the APK on your Android device and follow the installation prompts.
+## Getting started
 
-Only install APK files obtained from the official project repository. Review the release notes for changes and known limitations.
+Download the Android APK from [Releases](https://github.com/Shiruuukawa/AidWise-First-Aid-Guide-Mobile-Application-/releases).
 
-## Build from source
-
-Requirements: Flutter SDK, Dart (included with Flutter), Android SDK, and Git. Use a Flutter version compatible with the project's `pubspec.yaml`.
+To run from source, install Flutter and the Android SDK, then run:
 
 ```bash
 git clone https://github.com/Shiruuukawa/AidWise-First-Aid-Guide-Mobile-Application-.git
-cd AidWise-First-Aid-Guide-Mobile-Application-
+cd AidWise-First-Aid-Guide-Mobile-Application-/aidwise
 flutter pub get
-flutter analyze
-flutter test
-flutter run
+flutter run --profile
 ```
 
-To generate a release APK:
+To build a release APK:
 
 ```bash
 flutter build apk --release
 ```
 
-APK output: `build/app/outputs/flutter-apk/app-release.apk`
+## About
 
-## Scope and safety
+Developed as a student project at the City College of Tagaytay, School of Computer Studies.
 
-AidWise is intended for first-aid education and basic campus injury guidance. It is not a medical diagnostic tool or a substitute for professional care. For serious injuries, worsening symptoms, or medical emergencies, seek immediate professional assistance.
+AidWise is for first-aid education and is not a substitute for professional medical care. Seek immediate medical assistance in an emergency. Medical content requires professional review before formal campus deployment.
 
-The current release is focused on the City College of Tagaytay campus. Clinic details and local medical information should be confirmed with campus personnel. Filipino medical guide translations are still being completed, so some guide content remains in English.
+<hr>
 
-## Acknowledgments
-
-Developed as a student project for the City College of Tagaytay, School of Computer Studies.
-
-First-aid information is drawn from the references documented in the application. Medical content and translations should be reviewed by qualified healthcare professionals before formal campus deployment.
-
----
-
-AidWise · First aid for students.
+<p align="center">
+  © 2026 AidWise. All rights reserved.
+</p>
