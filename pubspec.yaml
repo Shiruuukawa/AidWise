@@ -1,7 +1,7 @@
 name: aid_wise
-description: "A new Flutter project."
+description: An offline first-aid guide and NLP-based conversational assistant designed for City College of Tagaytay students.
 publish_to: 'none'
-version: 0.1.0+1
+version: 1.1.5+6
 
 environment:
   sdk: ^3.14.0
@@ -9,8 +9,14 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  material_ui: ^1.1.0
+  speech_to_text: ^7.3.0
+  audioplayers: ^6.4.0
+  shared_preferences: ^2.3.2
+  url_launcher: ^6.3.0
+  flutter_svg: ^2.0.10+1
+  http: ^1.6.0
 
+  material_ui: any
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -18,3 +24,14 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/data/nlp/english/
+    - assets/data/nlp/filipino/
+    - assets/data/nlp/shared/
+    - assets/images/
+    - assets/icons/
+    - assets/sounds/
+
+homepage: https://github.com/Shiruuukawa/AidWise-WEB-
+repository: https://github.com/Shiruuukawa/AidWise-First-Aid-Guide-Mobile-Application-

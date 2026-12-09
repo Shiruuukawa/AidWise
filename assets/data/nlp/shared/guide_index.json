@@ -1,0 +1,256 @@
+{
+  "head--bump-or-swelling-on-the-head-hematoma-goose-egg": [
+    "swelling"
+  ],
+  "head--scalp-cuts-lacerations": [
+    "cut"
+  ],
+  "head--scalp-bruises-contusions": [
+    "bruise"
+  ],
+  "head--scalp-scrapes-abrasions": [
+    "scrape"
+  ],
+  "head--concussion": [
+    "concussion"
+  ],
+  "face--facial-trauma": [
+    "facial trauma"
+  ],
+  "face--facial-fractures": [
+    "fracture"
+  ],
+  "face--minor-swelling": [
+    "swelling"
+  ],
+  "face--facial-cuts": [
+    "cut"
+  ],
+  "face--facial-burns": [
+    "burn"
+  ],
+  "eyes--eye-irritation": [
+    "irritation"
+  ],
+  "eyes--dust-or-foreign-object-in-the-eye": [
+    "foreign object"
+  ],
+  "eyes--eye-redness": [
+    "redness"
+  ],
+  "eyes--minor-eye-injuries": [
+    "eye injury"
+  ],
+  "eyes--chemical-exposure-eye-face": [
+    "chemical exposure"
+  ],
+  "ears--minor-cuts-ear": [
+    "cut"
+  ],
+  "ears--bruised-ear": [
+    "bruise"
+  ],
+  "ears--ear-swelling": [
+    "swelling"
+  ],
+  "ears--foreign-object-in-the-ear": [
+    "foreign object"
+  ],
+  "ears--ear-bleeding": [
+    "bleeding"
+  ],
+  "nose--nosebleed": [
+    "nosebleed"
+  ],
+  "nose--minor-cuts-or-scratches-nose": [
+    "cut",
+    "scrape"
+  ],
+  "nose--bruised-nose": [
+    "bruise"
+  ],
+  "nose--suspected-broken-nose": [
+    "broken nose"
+  ],
+  "nose--foreign-object-in-the-nose": [
+    "foreign object"
+  ],
+  "mouth-and-teeth--cut-or-injured-lips": [
+    "cut"
+  ],
+  "mouth-and-teeth--tongue-cuts": [
+    "cut"
+  ],
+  "mouth-and-teeth--gum-injuries": [
+    "gum injury"
+  ],
+  "mouth-and-teeth--knocked-out-tooth": [
+    "knocked out tooth"
+  ],
+  "mouth-and-teeth--mouth-burns": [
+    "burn"
+  ],
+  "neck--neck-muscle-strain": [
+    "strain"
+  ],
+  "neck--neck-stiffness-after-an-injury": [
+    "neck stiffness"
+  ],
+  "neck--minor-bruising-neck": [
+    "bruise"
+  ],
+  "neck--suspected-neck-injury": [
+    "neck injury"
+  ],
+  "shoulders-and-arms--shoulder-strain": [
+    "strain"
+  ],
+  "shoulders-and-arms--shoulder-sprain": [
+    "sprain"
+  ],
+  "shoulders-and-arms--shoulder-bruise": [
+    "bruise"
+  ],
+  "shoulders-and-arms--shoulder-swelling": [
+    "swelling"
+  ],
+  "shoulders-and-arms--suspected-shoulder-dislocation": [
+    "dislocation"
+  ],
+  "shoulders-and-arms--arm-sprain": [
+    "sprain"
+  ],
+  "shoulders-and-arms--arm-strain": [
+    "strain"
+  ],
+  "shoulders-and-arms--arm-bruises-contusion": [
+    "bruise"
+  ],
+  "shoulders-and-arms--arm-cuts-lacerations-abrasions": [
+    "cut",
+    "scrape"
+  ],
+  "shoulders-and-arms--arm-burns-thermal-chemical-or-sun": [
+    "burn"
+  ],
+  "shoulders-and-arms--suspected-arm-fracture-broken-arm": [
+    "fracture"
+  ],
+  "chest--chest-bruises": [
+    "bruise"
+  ],
+  "chest--chest-muscle-soreness": [
+    "strain"
+  ],
+  "chest--swollen-chest-skin": [
+    "swelling"
+  ],
+  "chest--chest-tenderness": [
+    "tenderness"
+  ],
+  "chest--chest-abrasion": [
+    "scrape"
+  ],
+  "stomach--swallowing-non-food-objects": [
+    "swallowing object"
+  ],
+  "stomach--choking-on-food": [
+    "choking"
+  ],
+  "stomach--stomachache": [
+    "stomachache"
+  ],
+  "stomach--vomiting": [
+    "vomiting"
+  ],
+  "stomach--minor-abdominal-skin-irritation": [
+    "irritation"
+  ],
+  "back--back-muscle-spasm": [
+    "muscle spasm"
+  ],
+  "back--upper-lower-back-muscle-strain": [
+    "strain"
+  ],
+  "back--suspected-spinal-trauma": [
+    "spinal trauma"
+  ],
+  "back--upper-back-or-shoulder-blade-bruise": [
+    "bruise"
+  ],
+  "back--localized-rib-or-spine-impact": [
+    "rib impact"
+  ],
+  "hands-and-fingers--thermal-burns": [
+    "burn"
+  ],
+  "hands-and-fingers--blister": [
+    "blister"
+  ],
+  "hands-and-fingers--hand-cuts": [
+    "cut"
+  ],
+  "hands-and-fingers--hand-scrapes": [
+    "scrape"
+  ],
+  "hands-and-fingers--pinched-fingers": [
+    "pinched fingers"
+  ],
+  "wrists--wrist-sprain": [
+    "sprain"
+  ],
+  "wrists--wrist-bruise-contusion": [
+    "bruise"
+  ],
+  "wrists--wrist-dislocation": [
+    "dislocation"
+  ],
+  "wrists--wrist-strain": [
+    "strain"
+  ],
+  "legs--pulled-hamstring-or-calf-muscle": [
+    "strain"
+  ],
+  "legs--scraped-leg-skin": [
+    "scrape"
+  ],
+  "legs--knee-scrape": [
+    "scrape"
+  ],
+  "legs--shin-bruise": [
+    "bruise"
+  ],
+  "legs--overstretched-leg-muscle": [
+    "strain"
+  ],
+  "ankles--achilles-tendon-strain": [
+    "strain"
+  ],
+  "ankles--ankle-abrasion": [
+    "scrape"
+  ],
+  "ankles--ankle-scratch": [
+    "scrape"
+  ],
+  "ankles--ankle-tenderness": [
+    "tenderness"
+  ],
+  "ankles--ankle-swelling": [
+    "swelling"
+  ],
+  "feet-and-toes--shoe-friction-blister": [
+    "blister"
+  ],
+  "feet-and-toes--arch-strain": [
+    "strain"
+  ],
+  "feet-and-toes--torn-toenail": [
+    "torn toenail"
+  ],
+  "feet-and-toes--stubbed-toe": [
+    "stubbed toe"
+  ],
+  "feet-and-toes--pinched-foot": [
+    "pinched foot"
+  ]
+}

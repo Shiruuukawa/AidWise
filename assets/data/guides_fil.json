@@ -1,0 +1,2197 @@
+{
+  "hands-and-fingers--hand-cuts": {
+    "description": "Hiwa o sugat sa balat ng kamay dahil sa matalim o magaspang na bagay.",
+    "summary": "Hiwa o sugat sa balat ng kamay dahil sa matalim o magaspang na bagay.",
+    "symptoms": [
+      "May nakikitang hiwa sa balat",
+      "Pagdurugo",
+      "Masakit o mahapdi",
+      "Maaaring mahirap igalaw ang daliring nasaktan"
+    ],
+    "causes": [
+      "Gilid ng papel, gunting, gamit sa paggawa ng proyekto, basag na bagay o matalim na kagamitan."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Maghugas ng kamay kung kaya. Diinan nang tuloy-tuloy ang sugat gamit ang malinis na gauze o tela."
+      },
+      {
+        "title": "",
+        "body": "Kapag tumigil ang pagdurugo, banlawan ang sugat sa malinis na umaagos na tubig."
+      },
+      {
+        "title": "",
+        "body": "Takpan ng sterile na pantakip sa sugat o plaster."
+      },
+      {
+        "title": "",
+        "body": "Sabihin sa isang nakatatanda. Tingnan kung normal pa ang galaw at pakiramdam ng kamay."
+      }
+    ],
+    "avoid": [
+      "Huwag sundutin ang sugat, tanggalin ang bagay na nakabaon nang malalim, o lagyan ng alcohol o hydrogen peroxide ang loob ng sugat."
+    ],
+    "help_text": "Humingi agad ng tulong kung malakas o hindi tumitigil ang pagdurugo, malalim o nakabuka ang sugat, nawawala ang pakiramdam o galaw, o marumi o kalawangin ang bagay na nakasugat.",
+    "help": []
+  },
+  "wrists--wrist-sprain": {
+    "description": "Nabanat o napunit ang mga litid na sumusuporta sa kasukasuan ng pulso.",
+    "summary": "Nabanat o napunit ang mga litid na sumusuporta sa kasukasuan ng pulso.",
+    "symptoms": [
+      "Masakit ang paligid ng pulso",
+      "Pamamaga o sakit kapag hinawakan",
+      "Maaaring magkaroon ng pasa",
+      "Masakit kapag humahawak o ginagalaw ang pulso"
+    ],
+    "causes": [
+      "Pagkahulog na nakasalo ang kamay, pagkapilipit ng pulso, o pagkabangga habang naglalaro."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang ginagawa at ipahinga ang pulso."
+      },
+      {
+        "title": "",
+        "body": "Maglagay ng cold pack na nakabalot sa tela nang hanggang 20 minuto sa bawat paggamit."
+      },
+      {
+        "title": "",
+        "body": "Suportahan ang pulso sa komportable at tuwid na posisyon. Tanggalin ang masikip na alahas."
+      },
+      {
+        "title": "",
+        "body": "Sabihin sa isang nakatatanda. Magpatingin kung malakas ang sakit o malaki ang pamamaga."
+      }
+    ],
+    "avoid": [
+      "Huwag piliting igalaw o imasahe ang pulso. Huwag balutin nang sobrang higpit na namamanhid o nag-iiba ang kulay ng mga daliri."
+    ],
+    "help_text": "Magpatingin kung matindi ang sakit, nag-iba ang hugis, namamanhid, hindi magamit ang kamay, o pinaghihinalaang may bali.",
+    "help": []
+  },
+  "hands-and-fingers--thermal-burns": {
+    "description": "Paso sa balat dahil sa init, mainit na likido, singaw o mainit na bagay.",
+    "summary": "Paso sa balat dahil sa init, mainit na likido, singaw o mainit na bagay.",
+    "symptoms": [
+      "Sakit at pamumula",
+      "Pamamaga",
+      "Maaaring magkaroon ng paltos",
+      "Maselan o masakit ang balat sa bahaging napaso"
+    ],
+    "causes": [
+      "Pagkahawak sa mainit na lutuan, kagamitan sa laboratoryo, mainit na likido, singaw o mainit na ibabaw."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Lumayo sa pinanggagalingan ng init."
+      },
+      {
+        "title": "",
+        "body": "Palamigin ang paso sa umaagos na malamig-lamig na tubig sa loob ng 20 minuto."
+      },
+      {
+        "title": "",
+        "body": "Tanggalin ang singsing o masikip na bagay bago mamaga, kung hindi nakadikit sa balat."
+      },
+      {
+        "title": "",
+        "body": "Takpan nang maluwag gamit ang malinis na pantakip sa sugat na walang himulmol. Sabihin sa nakatatanda."
+      }
+    ],
+    "avoid": [
+      "Huwag gumamit ng yelo, mantikilya, toothpaste o langis. Huwag putukin ang paltos o hilahin ang damit na nakadikit sa paso."
+    ],
+    "help_text": "Magpatingin kung napaso ang kamay, malaki o malalim ang paso, mula sa kemikal o kuryente, o maputi, maitim na sunog o manhid ang balat.",
+    "help": []
+  },
+  "legs--knee-scrape": {
+    "description": "Mababaw na gasgas sa tuhod, madalas dahil sa pagkadapa sa magaspang na lugar.",
+    "summary": "Mababaw na gasgas sa tuhod, madalas dahil sa pagkadapa sa magaspang na lugar.",
+    "symptoms": [
+      "Namumula o gasgas ang balat sa tuhod",
+      "Mahapdi kapag binabaluktot ang tuhod",
+      "Kaunting dugo o likido",
+      "May dumi o maliliit na bato sa ibabaw"
+    ],
+    "causes": [
+      "Pagkadapa habang tumatakbo o naglalaro, o pagkadulas sa semento o magaspang na lupa."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Banlawan ang gasgas gamit ang malinis na tubig. Dahan-dahang alisin ang dumi na madaling matanggal."
+      },
+      {
+        "title": "",
+        "body": "Diinan nang bahagya kung dumudugo."
+      },
+      {
+        "title": "",
+        "body": "Takpan ng sterile na pantakip sa sugat na hindi dumidikit."
+      },
+      {
+        "title": "",
+        "body": "Palitan ang pantakip kapag marumi o basa. Bantayan kung may senyales ng impeksiyon."
+      }
+    ],
+    "avoid": [
+      "Huwag kuskusin nang madiin ang tuhod, balatan ang balat, o lagyan ng alcohol o peroxide ang sugat."
+    ],
+    "help_text": "Magpatingin kung malalim o malawak ang gasgas, may nakabaong dumi, o lalo pang namumula, umiinit o sumasakit.",
+    "help": []
+  },
+  "legs--shin-bruise": {
+    "description": "Pasa sa harap ng ibabang bahagi ng binti dahil sa pagkakatama sa matigas na bagay.",
+    "summary": "Pasa sa harap ng ibabang bahagi ng binti dahil sa pagkakatama sa matigas na bagay.",
+    "symptoms": [
+      "Masakit kapag hinawakan ang harap ng binti",
+      "Pamamaga sa natamaang bahagi",
+      "Pagbabago ng kulay ng balat",
+      "Masakit kapag naglalakad o hinahawakan ang bahagi"
+    ],
+    "causes": [
+      "Pagsipa o pagkakatama sa mesa, banggaan habang naglalaro, o pagkahulog sa matigas na bagay."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang ginagawa at ipahinga ang binti."
+      },
+      {
+        "title": "",
+        "body": "Maglagay ng cold pack na nakabalot sa tela sa loob ng 15–20 minuto."
+      },
+      {
+        "title": "",
+        "body": "Itaas ang binti kung namamaga at komportable ito."
+      },
+      {
+        "title": "",
+        "body": "Bantayan kung kaya pang maglakad at kung lumalala ang sakit."
+      }
+    ],
+    "avoid": [
+      "Huwag imasahe ang bahagi, direktang lagyan ng yelo, o ipagpatuloy ang sports kung masakit maglakad."
+    ],
+    "help_text": "Magpatingin kung matindi ang sakit, hindi matapakan ang paa, malaki ang pamamaga, nagbago ang hugis ng binti, o lumalala ang sakit.",
+    "help": []
+  },
+  "feet-and-toes--shoe-friction-blister": {
+    "description": "Paltos na may likido sa loob dahil sa paulit-ulit na pagkiskis ng sapatos sa balat ng paa.",
+    "summary": "Paltos na may likido sa loob dahil sa paulit-ulit na pagkiskis ng sapatos sa balat ng paa.",
+    "symptoms": [
+      "Nakaumbok na balat na may likido sa loob",
+      "Mahapdi o masakit kapag hinawakan",
+      "Masakit kapag naglalakad",
+      "Namumula ang bahaging nakikiskis"
+    ],
+    "causes": [
+      "Bago, masikip, maluwag o hindi kasya na sapatos, basang medyas, o mahabang paglalakad."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil o bawasan ang gawaing nagdudulot ng pagkiskis."
+      },
+      {
+        "title": "",
+        "body": "Dahan-dahang linisin at patuyuin ang bahagi."
+      },
+      {
+        "title": "",
+        "body": "Takpan ng plaster para sa paltos o pantakip sa sugat na may malambot na sapin."
+      },
+      {
+        "title": "",
+        "body": "Gumamit ng tuyong medyas at komportableng sapatos habang naghihilom."
+      }
+    ],
+    "avoid": [
+      "Huwag putukin ang paltos o balatan ang balat na nakatakip dito."
+    ],
+    "help_text": "Magpatingin kung umiinit, lalo pang namumula, namamaga, sumasakit o may lumalabas na nana.",
+    "help": []
+  },
+  "nose--nosebleed": {
+    "description": "Pagdurugo ng maliliit na ugat sa loob ng butas ng ilong. Kadalasan, ang dugo ay galing sa harap na bahagi ng gitnang pader ng ilong at madaling mapatigil sa first aid. Kapag galing sa mas malalim na bahagi sa likod ng ilong, maaaring mas malakas ang dugo at kailangan agad ng tulong medikal.",
+    "summary": "Pagdurugo ng maliliit na ugat sa loob ng ilong.",
+    "symptoms": [
+      "Matingkad na pulang dugo na tumutulo o umaagos mula sa isa o parehong butas ng ilong",
+      "Pakiramdam na may mainit na likidong dumadaloy sa likod ng lalamunan, lalo na kapag nakahiga o nakatingala",
+      "Lasang bakal sa bibig o pagdura ng dugo",
+      "Bahagyang barado ang ilong o may namuong dugo kapag humina ang pagdurugo"
+    ],
+    "causes": [
+      "Tuyong hangin sa loob ng silid o init na nagpapatuyo sa loob ng ilong",
+      "Pagkutkot, malakas na pagsinga, o iritasyon dahil sa sipon at allergy",
+      "Bahagyang pagkakatama sa ilong",
+      "Madalas na paggamit ng nasal spray para sa baradong ilong o gamot na nagpapalabnaw ng dugo tulad ng aspirin, warfarin o NSAIDs",
+      "Mataas na blood pressure o sakit na may kinalaman sa pagdurugo, lalo na sa malakas na pagdurugo mula sa likod ng ilong"
+    ],
+    "steps": [
+      {
+        "title": "Umupo at yumuko nang bahagya",
+        "body": "Paupuin nang maayos at payapain ang tao. Bahagyang iyuko ang ulo at katawan para lumabas ang dugo sa ilong sa halip na dumaloy sa lalamunan. Nakatutulong ito upang hindi maduwal, umubo o mabulunan."
+      },
+      {
+        "title": "Pisilin ang malambot na bahagi ng ilong",
+        "body": "Gamitin ang hinlalaki at hintuturo para pisilin nang maayos ang malambot na ibabang bahagi ng ilong, sa ilalim ng matigas na tulay ng ilong. Paglapitin ang dalawang butas ng ilong sa gitna."
+      },
+      {
+        "title": "Diinan nang tuloy-tuloy sa loob ng 10 hanggang 15 minuto",
+        "body": "Huminga nang mahinahon sa bibig. Panatilihin ang tuloy-tuloy na pagpisil sa loob ng buong 10 hanggang 15 minuto. Gumamit ng timer. Huwag bibitaw nang maaga para silipin."
+      },
+      {
+        "title": "Cold compress kung nais",
+        "body": "Habang nakapisil, dahan-dahang ilagay ang ice pack o malamig na tela na nakabalot sa tuwalya sa ibabaw ng ilong o pisngi para makatulong sa pagsikip ng mga ugat."
+      },
+      {
+        "title": "Ulitin nang isang beses kung kailangan",
+        "body": "Kung dumudugo pa pagkatapos ng 15 minuto, pisilin muli nang maayos sa loob ng 10 hanggang 15 minuto nang hindi bumibitaw."
+      },
+      {
+        "title": "Pagkatapos tumigil ang dugo",
+        "body": "Pagpahingahin nang tahimik sa loob ng ilang oras. Iwasan ang pagyuko o pagbubuhat ng mabigat. Huwag munang suminga o kutkutin ang ilong para hindi matanggal ang namuong dugo."
+      }
+    ],
+    "avoid": [
+      "Huwag itingala ang ulo o humiga nang patag. Ang paglunok ng dugo ay maaaring makairita sa tiyan, magdulot ng pagsusuka o makabara sa daanan ng hangin.",
+      "Huwag magsiksik ng tissue, toilet paper, bulak o gauze sa loob ng ilong. Maaaring matanggal ang namuong dugo kapag hinugot at dumugo muli.",
+      "Huwag bumitaw sa pagpisil tuwing isa o dalawang minuto para tingnan kung tumigil na ang dugo.",
+      "Huwag suminga, kuskusin o kutkutin ang ilong sa loob ng ilang oras pagkatapos tumigil ang dugo."
+    ],
+    "help_text": "Humingi agad ng emergency na tulong kung may alinman sa mga sumusunod:",
+    "help": [
+      "Hindi tumigil ang dugo matapos ang 20 hanggang 30 minutong tuloy-tuloy at maayos na pagpisil",
+      "Napakalakas o bumubulwak ang dugo, o mabilis na dumadaloy ang dugo sa likod ng lalamunan",
+      "Nahihilo, nanghihina, parang mahihimatay o hirap huminga ang tao",
+      "Nagsimula ang dugo matapos masaktan ang ulo, maaksidente sa sasakyan o matamaan nang malakas ang mukha, lalo na kung malabnaw o may kasamang malinaw na likido",
+      "Umiinom ang tao ng gamot na nagpapalabnaw ng dugo o may malubhang mataas na blood pressure at hindi agad tumitigil ang dugo"
+    ]
+  },
+  "shoulders-and-arms--arm-sprain": {
+    "summary": "Pag-unat o pagkapunit ng mga ligament (matitibay na himaymay na nag-uugnay sa mga buto) sa kasukasuan ng braso, karaniwan sa siko o wrist.",
+    "description": "Pag-unat o pagkapunit ng mga ligament (matitibay na himaymay na nag-uugnay sa mga buto) sa kasukasuan ng braso, karaniwan sa siko o wrist.",
+    "symptoms": [
+      "Matalim na sakit sa siko o wrist na lumalala kapag gumagalaw.",
+      "Mabilis na pamamaga at pananakit kapag hinahawakan ang kasukasuan.",
+      "Pasa sa nasaktang bahagi.",
+      "Paninigas, kawalan ng katatagan o panghihina ng kasukasuan."
+    ],
+    "causes": [
+      "Pagkatumba nang nakaunat ang kamay, biglang pagkapilipit ng braso o wrist, o sobrang pag-unat ng siko habang naglalaro o nagbubuhat."
+    ],
+    "steps": [
+      {
+        "title": "Ipahinga ang kasukasuan",
+        "body": "Itigil agad ang paggamit sa nasaktang braso. Iwasang magbuhat, humawak nang mahigpit o pumilipit sa loob ng 24–48 oras."
+      },
+      {
+        "title": "Cold compress",
+        "body": "Ilagay ang ice pack na nakabalot sa manipis na tuwalya sa namamagang kasukasuan nang 15–20 minuto bawat 2–3 oras sa unang 48 oras."
+      },
+      {
+        "title": "Banayad na compression",
+        "body": "Balutin nang banayad ang siko o wrist gamit ang elastic bandage. Dapat sapat ang suporta ngunit hindi masikip."
+      },
+      {
+        "title": "Itaas ang braso",
+        "body": "Ipatong ang braso sa mga unan upang mas mataas sa puso ang nasaktang kasukasuan kapag nakaupo o nakahiga."
+      },
+      {
+        "title": "Pangangasiwa sa sakit",
+        "body": "Gamitin lamang ang over-the-counter pain reliever gaya ng ibuprofen o acetaminophen ayon sa tagubilin kung ligtas para sa iyo."
+      }
+    ],
+    "avoid": [
+      "Paglalagay ng init (heating pad o mainit na compress) sa unang 48 oras.",
+      "Sobrang paghigpit ng bandage na nagiging maputla, asul, malamig o nangingilig ang mga daliri.",
+      "Sapilitang pag-unat ng kasukasuan habang masakit sa simula ng paggaling."
+    ],
+    "help_text": "Magpatingin kung may narinig na malakas na pop nang masaktan, mukhang baluktot o hindi matatag ang kasukasuan, hindi mabaluktot o maituwid ang braso, o hindi bumubuti ang sakit at pamamaga makalipas ang 3–5 araw.",
+    "help": []
+  },
+  "shoulders-and-arms--arm-strain": {
+    "summary": "Pinsala dahil sa labis na pag-unat o pagkapunit ng muscle fibers o tendon sa itaas na braso (biceps, triceps) o forearm.",
+    "description": "Pinsala dahil sa labis na pag-unat o pagkapunit ng muscle fibers o tendon sa itaas na braso (biceps, triceps) o forearm.",
+    "symptoms": [
+      "Biglang matalim o mapurol na sakit sa kalamnan.",
+      "Muscle spasm, pulikat o paninikip kapag binabaluktot o iniuunat ang braso.",
+      "Panghihina kapag nagbubuhat, humihila o humahawak.",
+      "Pananakit kapag hinahawakan at bahagyang pamamaga ng kalamnan."
+    ],
+    "causes": [
+      "Maling paraan ng pagbubuhat, biglang malakas na paghila, paulit-ulit na galaw (typing, pagpukpok, racquet sports), o ehersisyo nang walang warm-up."
+    ],
+    "steps": [
+      {
+        "title": "Ipahinga ang kalamnan",
+        "body": "Ipahinga agad ang kalamnan upang hindi lumala ang maliit na punit."
+      },
+      {
+        "title": "Cold compress",
+        "body": "Maglagay ng ice pack na nakabalot sa tela nang 15–20 minuto bawat 2–3 oras sa unang 48 oras para sa sakit at pamamaga."
+      },
+      {
+        "title": "Suporta at compression",
+        "body": "Kung namamaga, balutin nang banayad ang braso o forearm ng elastic bandage. Ipatong sa unan o suportahan gamit ang sling."
+      },
+      {
+        "title": "Itaas ang braso",
+        "body": "Itaas ang braso sa antas na mas mataas sa puso habang nagpapahinga upang mabawasan ang fluid buildup."
+      },
+      {
+        "title": "Banayad na paggalaw",
+        "body": "Kapag humupa ang matinding sakit, dahan-dahang ibaluktot at ituwid nang hindi masakit upang maibalik ang flexibility."
+      }
+    ],
+    "avoid": [
+      "Pagbubuhat ng mabigat o mabigat na ehersisyo bago bumalik ang lakas.",
+      "Paglalagay ng init sa unang 48 oras.",
+      "Malalim at madiing pagmamasahe sa bagong punit na kalamnan."
+    ],
+    "help_text": "Magpatingin kung may nakikitang bukol o lubog sa kalamnan (gaya ng Popeye bulge sa biceps), matinding pasa, hindi maigalaw ang braso, o masakit pa rin nang higit sa isang linggo.",
+    "help": []
+  },
+  "shoulders-and-arms--arm-bruises-contusion": {
+    "summary": "Pag-ipon ng dugo sa ilalim ng balat na hindi sugatan dahil sa tama na nakapinsala sa maliliit na daluyan ng dugo sa balat o kalamnan ng braso.",
+    "description": "Pag-ipon ng dugo sa ilalim ng balat na hindi sugatan dahil sa tama na nakapinsala sa maliliit na daluyan ng dugo sa balat o kalamnan ng braso.",
+    "symptoms": [
+      "Pagbabago ng kulay mula pula o lila hanggang asul, berde at dilaw-kayumanggi sa loob ng 1–2 linggo.",
+      "Pananakit kapag nadidiinan o natatamaan.",
+      "Bahagyang pamamaga sa isang lugar."
+    ],
+    "causes": [
+      "Pagkabangga sa matigas na gilid, pagkahulog, banggaan sa sports, blood draw o IV, o banayad na tama."
+    ],
+    "steps": [
+      {
+        "title": "Cold compress",
+        "body": "Maglagay agad ng ice pack na nakabalot sa tuwalya nang 15–20 minuto. Ulitin bawat 2–3 oras sa unang 24 oras."
+      },
+      {
+        "title": "Itaas ang braso",
+        "body": "Itaas ang braso nang mas mataas sa puso upang mabawasan ang daloy ng dugo at pressure sa pinsala."
+      },
+      {
+        "title": "Magpahinga",
+        "body": "Iwasan ang mabigat na gawain ng itaas na katawan sa unang araw kung malalim ang pasa sa kalamnan."
+      },
+      {
+        "title": "Mainit-init na compress sa kalaunan",
+        "body": "Kapag hindi na lumalaki ang pamamaga, maglagay ng mainit-init na tela nang 15 minuto ilang beses sa isang araw para sa sirkulasyon at pag-alis ng naipong dugo."
+      },
+      {
+        "title": "Pangangasiwa sa sakit",
+        "body": "Gumamit ng acetaminophen kung kailangan para sa pananakit."
+      }
+    ],
+    "avoid": [
+      "Pag-inom ng aspirin o ibuprofen agad matapos ang malakas na tama dahil maaaring lumala ang pagdurugo sa ilalim ng balat.",
+      "Pagkuskos o pagmamasahe ng bagong pasa.",
+      "Pagtusok o pagtatangkang palabasin ang dugo mula sa bukol o paltos."
+    ],
+    "help_text": "Magpatingin kung may matigas at masakit na bukol (hematoma), pamamanhid o paninikip sa forearm, umiinom ng blood thinner, o madalas magkaroon ng pasa nang walang alam na pinsala.",
+    "help": []
+  },
+  "chest--chest-bruises": {
+    "summary": "Pasa sa dibdib dahil sa direktang tama sa balat, kalamnan o malambot na tissue. Maaaring walang sugat sa balat.",
+    "description": "Pasa sa dibdib dahil sa direktang tama sa balat, kalamnan o malambot na tissue. Maaaring walang sugat sa balat.",
+    "symptoms": [
+      "Pananakit o sensitivity sa apektadong lugar",
+      "Bahagyang pamamaga o pagbabago ng kulay",
+      "Sakit na lumalala sa paggalaw, pag-ubo o malalim na paghinga",
+      "Masakit kapag hinahawakan"
+    ],
+    "causes": [
+      "Banggaan sa sports, pagkahulog sa mesa o railing, o tama ng bola o ibang bagay."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang aktibidad at tulungang magpahinga ang estudyante sa komportableng posisyon."
+      },
+      {
+        "title": "",
+        "body": "Maglagay ng cold pack na nakabalot sa tela nang 15–20 minuto bawat pagkakataon."
+      },
+      {
+        "title": "",
+        "body": "Hikayatin ang normal at banayad na paghinga; huwag balutin nang mahigpit ang dibdib."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang magulang o guardian at bantayan kung lumalala ang sakit o nagbabago ang paghinga."
+      }
+    ],
+    "avoid": [
+      "Huwag imasahe, direktang lagyan ng yelo o balutin nang mahigpit ang dibdib."
+    ],
+    "help_text": "Humingi agad ng medikal na tulong kung nahihirapang huminga, matindi o lumalalang sakit sa dibdib, nanghihina, umuubo ng dugo, o masakit matapos ang malakas na tama.",
+    "help": []
+  },
+  "chest--chest-muscle-soreness": {
+    "summary": "Pananakit ng mga kalamnan sa dingding ng dibdib matapos ang sobrang paggamit o hindi nakasanayang aktibidad.",
+    "description": "Pananakit ng mga kalamnan sa dingding ng dibdib matapos ang sobrang paggamit o hindi nakasanayang aktibidad.",
+    "symptoms": [
+      "Pananakit o paninikip ng kalamnan sa dibdib",
+      "Masakit kapag dinidiinan ang kalamnan",
+      "Hindi komportable kapag ginagalaw ang braso o itaas na katawan",
+      "Sakit na nagsimula matapos mag-ehersisyo o magbuhat"
+    ],
+    "causes": [
+      "Paulit-ulit na push-up, paghagis, pagbubuhat, mabigat na bag o mabigat na aktibidad."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang aktibidad at ipahinga ang masakit na kalamnan."
+      },
+      {
+        "title": "",
+        "body": "Gumamit ng nakabalot na cold pack nang 15–20 minuto kung bagong strain ang sanhi."
+      },
+      {
+        "title": "",
+        "body": "Iwasan ang galaw na nagpapalala ng sakit."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang nakatatanda kung kakaiba, tuloy-tuloy o lumalala ang sakit."
+      }
+    ],
+    "avoid": [
+      "Huwag ipagpalagay na kalamnan ang sanhi ng lahat ng pananakit ng dibdib. Huwag ipagpatuloy ang ehersisyo habang masakit."
+    ],
+    "help_text": "Humingi ng emergency help kung may pressure sa dibdib, hirap huminga, nahimatay o kumakalat ang sakit sa braso, panga o likod. Magpatingin kung hindi bumubuti.",
+    "help": []
+  },
+  "chest--swollen-chest-skin": {
+    "summary": "Pamamaga sa maliit na bahagi ng balat o tissue sa dibdib dahil sa iritasyon o banayad na tama.",
+    "description": "Pamamaga sa maliit na bahagi ng balat o tissue sa dibdib dahil sa iritasyon o banayad na tama.",
+    "symptoms": [
+      "Pamamaga sa maliit na lugar",
+      "Bahagyang pananakit o init",
+      "Pamumula o pagbabago ng kulay",
+      "Maliit na bukol sa apektadong lugar"
+    ],
+    "causes": [
+      "Banayad na tama, pagkiskis ng damit o equipment, kagat ng insekto o iritasyon ng balat."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang aktibidad at tingnan kung may ibang pinsala."
+      },
+      {
+        "title": "",
+        "body": "Maglagay sandali ng malamig at mamasa-masang tela o nakabalot na cold pack."
+      },
+      {
+        "title": "",
+        "body": "Gumamit ng maluwag na damit at iwasang makiskis ang lugar."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang magulang o guardian at bantayan kung kumakalat ang pamumula o lumalaki ang pamamaga."
+      }
+    ],
+    "avoid": [
+      "Huwag pisilin, tusukin o kamutin ang namamagang lugar; huwag lagyan ng hindi kilalang cream."
+    ],
+    "help_text": "Magpatingin kung mabilis lumaki ang pamamaga, matindi ang sakit, mainit ang balat na may lagnat, o matapos ang malakas na tama o may hirap sa paghinga.",
+    "help": []
+  },
+  "chest--chest-tenderness": {
+    "summary": "Sensitivity o pananakit sa dingding ng dibdib kapag hinahawakan o ginagalaw ang itaas na katawan.",
+    "description": "Sensitivity o pananakit sa dingding ng dibdib kapag hinahawakan o ginagalaw ang itaas na katawan.",
+    "symptoms": [
+      "Sakit kapag dinidiinan ang lugar",
+      "Bahagyang sakit sa pagpilipit o pag-abot",
+      "Sensitivity sa isang lugar",
+      "Sintomas matapos ang kilalang banayad na tama o aktibidad"
+    ],
+    "causes": [
+      "Banayad na banggaan, sobrang paggamit ng kalamnan, pressure mula sa equipment o paulit-ulit na galaw ng itaas na katawan."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang aktibidad at magpahinga."
+      },
+      {
+        "title": "",
+        "body": "Iwasang diinan o paulit-ulit na pindutin ang masakit na bahagi."
+      },
+      {
+        "title": "",
+        "body": "Gumamit ng nakabalot na malamig na pack nang sandali kung bagong tama."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang nakatatanda at obserbahan kung bumubuti ang sintomas."
+      }
+    ],
+    "avoid": [
+      "Huwag balutin nang mahigpit ang dibdib o balewalain ang pananakit na walang malinaw na sanhi."
+    ],
+    "help_text": "Humingi agad ng tulong kung hirap huminga, matindi ang sakit, nahihilo o nagsimula habang nag-eehersisyo. Magtanong sa healthcare professional kung patuloy ang sensitivity.",
+    "help": []
+  },
+  "chest--chest-abrasion": {
+    "summary": "Mababaw na gasgas kung saan natanggal ang bahagi ng panlabas na balat sa dibdib dahil sa pagkiskis.",
+    "description": "Mababaw na gasgas kung saan natanggal ang bahagi ng panlabas na balat sa dibdib dahil sa pagkiskis.",
+    "symptoms": [
+      "Mababaw at hilaw na balat",
+      "Bahagyang sakit o hapdi",
+      "Maliliit na patak ng dugo o malinaw na likido",
+      "Masakit kapag kumikiskis ang damit"
+    ],
+    "causes": [
+      "Pagkahulog sa magaspang na ibabaw, pagkiskis sa sports equipment, damit o strap."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Maghugas ng kamay at banlawan nang banayad ang gasgas sa malinis na umaagos na tubig."
+      },
+      {
+        "title": "",
+        "body": "Kung dumudugo, diinan nang banayad ng malinis na gauze hanggang tumigil."
+      },
+      {
+        "title": "",
+        "body": "Takpan ng sterile na non-stick dressing."
+      },
+      {
+        "title": "",
+        "body": "Panatilihing malinis at palitan ang dressing kung basa o marumi."
+      }
+    ],
+    "avoid": [
+      "Huwag kuskusin nang madiin, lagyan ng alcohol o hydrogen peroxide ang sugat, o balatan ang nakakabit na balat."
+    ],
+    "help_text": "Magpatingin kung malalim o malawak ang sugat, hindi maalis ang dumi sa pagbanlaw, lumalala ang pamumula, init, nana, lagnat o hindi mapigil na pagdurugo.",
+    "help": []
+  },
+  "stomach--swallowing-non-food-objects": {
+    "summary": "Pagkalunok ng hindi pagkain gaya ng barya o maliit na bahagi ng laruan. May mga bagay na maaaring magdulot ng malubhang pinsala sa loob ng katawan.",
+    "description": "Pagkalunok ng hindi pagkain gaya ng barya o maliit na bahagi ng laruan. May mga bagay na maaaring magdulot ng malubhang pinsala sa loob ng katawan.",
+    "symptoms": [
+      "May nakasaksi sa pagkalunok",
+      "Pag-ubo, pagsusuka o pagluwa, paglalaway o hirap lumunok",
+      "Pananakit ng lalamunan, dibdib o tiyan",
+      "Pagsusuka o ayaw kumain"
+    ],
+    "causes": [
+      "Aksidenteng pagkalunok habang naglalaro, humahawak ng maliliit na bagay o naglalagay ng bagay sa bibig."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Sabihan agad ang guro, school nurse o pinagkakatiwalaang nakatatanda."
+      },
+      {
+        "title": "",
+        "body": "Kung nasasakal at hindi makahinga, makapagsalita o makaubo nang mabisa, magpatulong sa nakatatanda na tumawag sa emergency services at magbigay ng choking first aid na naaayon sa edad."
+      },
+      {
+        "title": "",
+        "body": "Kung normal ang paghinga, pakalmahin ang estudyante at humingi agad ng medikal na payo."
+      },
+      {
+        "title": "",
+        "body": "Sabihin sa medical staff kung ano ang nalunok, kailan, at kung posibleng baterya o magnet iyon."
+      }
+    ],
+    "avoid": [
+      "Huwag piliting magsuka, magbigay ng pagkain o tubig para itulak ang bagay, o mangapa sa bibig gamit ang daliri."
+    ],
+    "help_text": "Ang button battery, magnet, matulis na bagay, hirap huminga o lumunok, matinding sakit o paulit-ulit na pagsusuka ay nangangailangan ng emergency assessment.",
+    "help": []
+  },
+  "stomach--choking-on-food": {
+    "summary": "Pagbara ng pagkain sa daanan ng hangin na nakaaapekto sa paghinga.",
+    "description": "Pagbara ng pagkain sa daanan ng hangin na nakaaapekto sa paghinga.",
+    "symptoms": [
+      "Hindi makapagsalita, makahinga o makaubo nang mabisa",
+      "Hawak ang lalamunan o nagpapanic",
+      "Mahina o walang tunog na pag-ubo",
+      "Asul o kulay abong labi o balat sa malubhang kaso"
+    ],
+    "causes": [
+      "Mabilis na pagkain, pagtawa o pagsasalita habang ngumunguya, o paglunok ng malaking piraso ng pagkain."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Sumigaw para humingi ng tulong at magpatawag sa emergency services."
+      },
+      {
+        "title": "",
+        "body": "Kung malakas pa ang pag-ubo, hikayating umubo at bantayang mabuti."
+      },
+      {
+        "title": "",
+        "body": "Kung hindi makahinga, makapagsalita o makaubo, dapat magbigay ng choking care na naaayon sa edad ang nakatatandang may training sa first aid."
+      },
+      {
+        "title": "",
+        "body": "Kung hindi na tumutugon, simulan ang CPR at sundin ang tagubilin ng emergency dispatcher."
+      }
+    ],
+    "avoid": [
+      "Huwag bigyan ng tubig o pagkain, mangapa sa bibig gamit ang daliri, o iwanang mag-isa."
+    ],
+    "help_text": "Emergency ang matinding choking. Kailangan ding magpatingin kung patuloy ang pag-ubo, wheezing o hirap huminga matapos maalis ang bara.",
+    "help": []
+  },
+  "stomach--stomachache": {
+    "summary": "Sakit o hindi komportableng pakiramdam sa tiyan na maaaring panandalian o senyales ng sakit o pinsala.",
+    "description": "Sakit o hindi komportableng pakiramdam sa tiyan na maaaring panandalian o senyales ng sakit o pinsala.",
+    "symptoms": [
+      "Pulikat, pananakit o paninikip",
+      "Pagduduwal o kawalan ng gana",
+      "Paglobo ng tiyan o hangin",
+      "Pagbabago sa pagdumi"
+    ],
+    "causes": [
+      "Indigestion, hangin, constipation, virus sa tiyan, hindi hiyang sa pagkain o stress."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang mabigat na aktibidad at hayaang magpahinga sa komportableng posisyon."
+      },
+      {
+        "title": "",
+        "body": "Magbigay ng maliliit na lagok ng tubig kung alerto at hindi nagsusuka."
+      },
+      {
+        "title": "",
+        "body": "Huwag piliting kumain; payagan ang magaan na pagkain kapag bumalik ang gana."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang magulang o guardian at bantayan ang lokasyon, tindi at tagal ng sakit."
+      }
+    ],
+    "avoid": [
+      "Huwag diinan ang tiyan, magbigay ng gamot nang walang gabay ng nakatatanda o medical professional, o balewalain ang matinding sakit."
+    ],
+    "help_text": "Humingi agad ng tulong kung matindi o lumalala ang sakit, matigas o namamagang tiyan, dugo sa suka o dumi, nahimatay, tuloy-tuloy na pagsusuka, lagnat na may matinding sakit, o sakit matapos ang tama.",
+    "help": []
+  },
+  "stomach--vomiting": {
+    "summary": "Malakas na paglabas ng laman ng tiyan sa bibig. Maaari itong magdulot ng dehydration.",
+    "description": "Malakas na paglabas ng laman ng tiyan sa bibig. Maaari itong magdulot ng dehydration.",
+    "symptoms": [
+      "Pagduduwal bago magsuka",
+      "Paulit-ulit na pagsusuka",
+      "Kawalan ng gana",
+      "Pagkapagod o senyales ng dehydration gaya ng tuyong bibig"
+    ],
+    "causes": [
+      "Impeksiyon sa tiyan, sakit mula sa pagkain, motion sickness, migraine o ibang kondisyon."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Tulungan ang estudyanteng maupo nang tuwid o humiga nang patagilid kung kailangang magpahinga."
+      },
+      {
+        "title": "",
+        "body": "Magbigay ng madalas na maliliit na lagok ng tubig o oral rehydration solution kapag nakakayanan nang hindi sumusuka."
+      },
+      {
+        "title": "",
+        "body": "Gumamit ng lalagyan, magbigay ng privacy at maghugas ng kamay."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang magulang o guardian at ilayo muna ang estudyante sa paghahanda ng pagkain."
+      }
+    ],
+    "avoid": [
+      "Huwag piliting uminom o kumain nang marami at huwag magbigay ng gamot laban sa pagsusuka nang walang medikal na payo."
+    ],
+    "help_text": "Humingi agad ng tulong kung berde o madugo ang suka, matindi ang sakit sa tiyan, nalilito, may dehydration, hindi makapanatili ang ininom na likido, o nagsuka matapos matamaan ang ulo.",
+    "help": []
+  },
+  "stomach--minor-abdominal-skin-irritation": {
+    "summary": "Banayad na reaksyon ng balat sa tiyan gaya ng pansamantalang pamumula, pangangati o pagkikiskisan.",
+    "description": "Banayad na reaksyon ng balat sa tiyan gaya ng pansamantalang pamumula, pangangati o pagkikiskisan.",
+    "symptoms": [
+      "Maliliit na pula o iritadong bahagi",
+      "Pangangati, hapdi o banayad na init",
+      "Pagkatuyo o bahagyang pantal",
+      "Hindi komportable sa bahagi na kinikiskisan ng damit"
+    ],
+    "causes": [
+      "Masikip na damit, pawis, detergent, iritasyon ng tela o banayad na irritant."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Lumayo sa posibleng irritant at luwagan ang damit."
+      },
+      {
+        "title": "",
+        "body": "Banlawan nang banayad ang balat gamit ang malamig o maligamgam na tubig."
+      },
+      {
+        "title": "",
+        "body": "Patuyuin sa marahang pagtapik; huwag kuskusin."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang nakatatanda kung kumakalat o hindi bumubuti ang pantal."
+      }
+    ],
+    "avoid": [
+      "Huwag kamutin, lagyan ng hindi kilalang produkto o gumamit ng matapang na cream nang walang gabay."
+    ],
+    "help_text": "Humingi agad ng tulong kung namamaga ang mukha o dila, hirap huminga, malawak na paltos, lagnat o mabilis na pagkalat ng pamumula.",
+    "help": []
+  },
+  "back--back-muscle-spasm": {
+    "summary": "Hindi kusang paninigas ng kalamnan sa likod na nagdudulot ng biglang sakit o paninigas.",
+    "description": "Hindi kusang paninigas ng kalamnan sa likod na nagdudulot ng biglang sakit o paninigas.",
+    "symptoms": [
+      "Biglang paninikip o pulikat",
+      "Sakit sa isang bahagi ng likod",
+      "Paninigas o limitadong galaw",
+      "Naninigas o masakit ang kalamnan"
+    ],
+    "causes": [
+      "Sobrang paggamit, alanganing galaw, matagal na maling postura o pagbubuhat habang pumipilipit."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang aktibidad at tulungang makahanap ng komportableng posisyon."
+      },
+      {
+        "title": "",
+        "body": "Gumamit ng nakabalot na cold pack sa bagong pinsala. Maaaring makatulong ang banayad na init sa kalaunan kung komportable."
+      },
+      {
+        "title": "",
+        "body": "Banayad na galaw lamang na hindi nagpapalala ng sakit."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang magulang o guardian at bantayan ang sintomas."
+      }
+    ],
+    "avoid": [
+      "Huwag piliting mag-stretch, pilipitin ang likod, o magpadiin o magpamanipula ng gulugod."
+    ],
+    "help_text": "Humingi agad ng tulong kung nanghihina, namamanhid, hirap maglakad, hindi makontrol ang pag-ihi o pagdumi, may lagnat o masakit matapos ang malakas na pagkahulog o banggaan.",
+    "help": []
+  },
+  "back--upper-lower-back-muscle-strain": {
+    "summary": "Sobrang pag-unat o maliliit na punit sa kalamnan o tendon sa itaas o ibabang likod.",
+    "description": "Sobrang pag-unat o maliliit na punit sa kalamnan o tendon sa itaas o ibabang likod.",
+    "symptoms": [
+      "Sakit sa pagitan ng shoulder blades",
+      "Pananakit o paninikip",
+      "Sakit kapag umaabot, nagbubuhat o pumipilipit",
+      "Pagkapagod ng kalamnan o limitadong galaw"
+    ],
+    "causes": [
+      "Mabigat na bag, maling pagbubuhat, sports, paulit-ulit na pag-abot o paghila, biglang pagyuko o pagpilipit."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang pagbubuhat o sports."
+      },
+      {
+        "title": "",
+        "body": "Maglagay ng nakabalot na cold pack nang 15–20 minuto bawat pagkakataon sa unang isa o dalawang araw."
+      },
+      {
+        "title": "",
+        "body": "Suportahan ang likod sa komportableng posisyon."
+      },
+      {
+        "title": "",
+        "body": "Unti-unting bumalik sa aktibidad kapag bumuti ang sakit at pumayag ang nakatatanda o clinician."
+      }
+    ],
+    "avoid": [
+      "Huwag magbuhat ng mabigat, pilitin ang masakit na pag-unat o ilagay ang yelo nang direkta sa balat."
+    ],
+    "help_text": "Magpatingin kung matindi ang sakit, masakit matapos mahulog, may pamamanhid, panghihina, lagnat, hirap maglakad o hindi bumubuti ang sintomas.",
+    "help": []
+  },
+  "back--suspected-spinal-trauma": {
+    "summary": "Posibleng pinsala sa buto, ligament o spinal cord matapos ang malaking tama o pagkahulog.",
+    "description": "Posibleng pinsala sa buto, ligament o spinal cord matapos ang malaking tama o pagkahulog.",
+    "symptoms": [
+      "Sakit sa leeg o likod matapos ang aksidente",
+      "Pangingilig, pamamanhid o panghihina",
+      "Hirap gumalaw o tumayo",
+      "Sakit matapos mahulog, mabangga o matamaan nang malakas"
+    ],
+    "causes": [
+      "Pagkahulog mula sa mataas, banggaan sa sports, insidente sa sasakyan o direktang malakas na tama."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Tumawag sa emergency services at sabihan ang school nurse o pinagkakatiwalaang nakatatanda."
+      },
+      {
+        "title": "",
+        "body": "Pakiusapang huwag gumalaw ang estudyante sa posisyong nadatnan maliban kung may agarang panganib."
+      },
+      {
+        "title": "",
+        "body": "Suportahan ang ulo at leeg sa neutral na posisyon nang hindi pinipilit gumalaw."
+      },
+      {
+        "title": "",
+        "body": "Bantayan ang paghinga at pagtugon hanggang dumating ang tulong."
+      }
+    ],
+    "avoid": [
+      "Huwag galawin ang estudyante, ituwid ang leeg o likod, alisin ang helmet, o bigyan ng pagkain o inumin maliban kung kailangan para sa emergency care."
+    ],
+    "help_text": "Lahat ng pinaghihinalaang pinsala sa gulugod matapos ang malakas na trauma ay kailangan ng emergency assessment, lalo na kung may sakit, pamamanhid, panghihina o hirap huminga.",
+    "help": []
+  },
+  "back--upper-back-or-shoulder-blade-bruise": {
+    "summary": "Pinsala sa malambot na tissue dahil sa tama sa itaas na likod o shoulder blade.",
+    "description": "Pinsala sa malambot na tissue dahil sa tama sa itaas na likod o shoulder blade.",
+    "symptoms": [
+      "Pananakit sa isang lugar",
+      "Bahagyang pamamaga o pagbabago ng kulay",
+      "Sakit sa paggalaw ng balikat o itaas na likod",
+      "Masakit kapag hinahawakan"
+    ],
+    "causes": [
+      "Pagkahulog, banggaan sa sports, o tama ng bola o equipment."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang aktibidad at tingnan kung hirap huminga o may ibang pinsala."
+      },
+      {
+        "title": "",
+        "body": "Maglagay ng cold pack na nakabalot sa tela nang 15–20 minuto."
+      },
+      {
+        "title": "",
+        "body": "Magpahinga at iwasan ang galaw na nagpapalala ng sakit."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang magulang o guardian at bantayan kung lumalala."
+      }
+    ],
+    "avoid": [
+      "Huwag imasahe, ilagay nang direkta ang yelo, o balewalain ang sakit habang humihinga."
+    ],
+    "help_text": "Humingi agad ng tulong kung hirap huminga, matindi ang sakit, may deformity, parang mahihimatay o malakas ang tama.",
+    "help": []
+  },
+  "back--localized-rib-or-spine-impact": {
+    "summary": "Direktang tama sa maliit na bahagi ng tadyang o gulugod na maaaring magdulot ng pasa o mas malubhang pinsala.",
+    "description": "Direktang tama sa maliit na bahagi ng tadyang o gulugod na maaaring magdulot ng pasa o mas malubhang pinsala.",
+    "symptoms": [
+      "Pananakit o sensitivity sa isang lugar",
+      "Sakit kapag gumagalaw o humihinga nang malalim",
+      "Pamamaga o pagbabago ng kulay",
+      "Sakit na nagsimula agad matapos ang tama"
+    ],
+    "causes": [
+      "Banggaan, pagkahulog sa gilid ng bagay o tama ng sports equipment."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang aktibidad at sabihan ang guro o school nurse."
+      },
+      {
+        "title": "",
+        "body": "Panatilihin sa komportableng posisyon ang estudyante at iwasan ang hindi kailangang paggalaw."
+      },
+      {
+        "title": "",
+        "body": "Gumamit ng nakabalot na cold pack sa masakit na malambot na tissue kung walang hinalang malubhang pinsala."
+      },
+      {
+        "title": "",
+        "body": "Magpa-assess matapos ang malakas na tama o kung patuloy ang sakit."
+      }
+    ],
+    "avoid": [
+      "Huwag balutin nang mahigpit ang dibdib, diinan ang gulugod o bumalik sa sports habang masakit."
+    ],
+    "help_text": "Humingi ng emergency help kung hirap huminga, matindi ang sakit sa dibdib o likod, namamanhid, nanghihina o pinaghihinalaang may pinsala sa gulugod.",
+    "help": []
+  },
+  "hands-and-fingers--blister": {
+    "summary": "Maliit na supot ng likido sa ilalim ng balat, karaniwang dulot ng pagkiskis o pressure.",
+    "description": "Maliit na supot ng likido sa ilalim ng balat, karaniwang dulot ng pagkiskis o pressure.",
+    "symptoms": [
+      "Nakaumbok na paltos",
+      "Malinaw na likido sa loob",
+      "Pananakit o hapdi",
+      "Sakit kapag humahawak o nahahawakan"
+    ],
+    "causes": [
+      "Paulit-ulit na pagkiskis ng tools, sports equipment, panulat o hindi angkop na gloves."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang aktibidad na nagdudulot ng pagkiskis."
+      },
+      {
+        "title": "",
+        "body": "Linisin nang banayad at patuyuin sa marahang pagtapik."
+      },
+      {
+        "title": "",
+        "body": "Takpan ng blister plaster o malinis na padded dressing."
+      },
+      {
+        "title": "",
+        "body": "Panatilihing buo ang paltos at bantayan ang senyales ng impeksiyon."
+      }
+    ],
+    "avoid": [
+      "Huwag paputukin o balatan ang paltos at huwag ipagpatuloy ang aktibidad kung masakit."
+    ],
+    "help_text": "Magpatingin kung lumalala ang pamumula, init, pamamaga o may nana, o kung may kondisyong nakaaapekto sa paggaling.",
+    "help": []
+  },
+  "hands-and-fingers--hand-scrapes": {
+    "summary": "Mababaw na gasgas kung saan natanggal ang ibabaw ng balat dahil sa pagkiskis.",
+    "description": "Mababaw na gasgas kung saan natanggal ang ibabaw ng balat dahil sa pagkiskis.",
+    "symptoms": [
+      "Hilaw o mapulang balat",
+      "Hapdi o pananakit kapag hinahawakan",
+      "Maliliit na patak ng dugo",
+      "Dumi o maliliit na butil sa ibabaw"
+    ],
+    "causes": [
+      "Pagkahulog sa semento, magaspang na sahig, playground o sports court."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Banlawan ang gasgas sa malinis na umaagos na tubig."
+      },
+      {
+        "title": "",
+        "body": "Alisin nang banayad ang maluwag na dumi gamit ang malinis na gauze; huwag hukayin ang balat."
+      },
+      {
+        "title": "",
+        "body": "Patuyuin sa marahang pagtapik at takpan ng malinis na non-stick dressing."
+      },
+      {
+        "title": "",
+        "body": "Palitan ang dressing araw-araw o kapag basa o marumi."
+      }
+    ],
+    "avoid": [
+      "Huwag kuskusin nang madiin, lagyan ng matapang na kemikal o kutkutin ang langib."
+    ],
+    "help_text": "Magpatingin kung may nakabaong dumi, malawak o malalim ang sugat, patuloy ang pagdurugo o may senyales ng impeksiyon.",
+    "help": []
+  },
+  "hands-and-fingers--pinched-fingers": {
+    "summary": "Pinsala sa daliri kapag naipit o nadiinan sa pagitan ng mga bagay.",
+    "description": "Pinsala sa daliri kapag naipit o nadiinan sa pagitan ng mga bagay.",
+    "symptoms": [
+      "Sakit sa naipit na bahagi",
+      "Pamumula o pamamaga",
+      "Pananakit o pasa",
+      "Hirap ibaluktot ang daliri"
+    ],
+    "causes": [
+      "Pagsasara ng pinto, paglipat ng mesa, sports equipment o paghawak ng mabibigat na bagay."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Lumayo sa pinagmumulan ng pressure."
+      },
+      {
+        "title": "",
+        "body": "Alisin agad ang singsing kung maaari bago lumala ang pamamaga."
+      },
+      {
+        "title": "",
+        "body": "Maglagay ng cold pack na nakabalot sa tela nang 15–20 minuto."
+      },
+      {
+        "title": "",
+        "body": "Ipahinga ang daliri at sabihan ang nakatatanda; huwag gamitin kung masakit."
+      }
+    ],
+    "avoid": [
+      "Huwag hilahin nang malakas, imasahe o subukang ituwid ang daliring may deformity."
+    ],
+    "help_text": "Magpa-assess kung matindi ang sakit, may deformity, pamamanhid, hindi maigalaw ang daliri, may pinsala sa kuko o pinaghihinalaang bali.",
+    "help": []
+  },
+  "wrists--wrist-bruise-contusion": {
+    "summary": "Pinsala sa maliliit na daluyan ng dugo at tissue sa ilalim ng balat na hindi sugatan matapos matamaan ang wrist.",
+    "description": "Pinsala sa maliliit na daluyan ng dugo at tissue sa ilalim ng balat na hindi sugatan matapos matamaan ang wrist.",
+    "symptoms": [
+      "Pananakit kapag hinahawakan ang tinamaang lugar",
+      "Bahagyang pamamaga",
+      "Pagbabago ng kulay ng balat",
+      "Sakit sa paggalaw o pagdiin sa wrist"
+    ],
+    "causes": [
+      "Direktang tama, pagkahulog, pagkabangga sa mesa o tama ng bola o equipment habang nasa paaralan."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Ipahinga ang wrist at iwasan ang masakit na aktibidad."
+      },
+      {
+        "title": "",
+        "body": "Maglagay ng cold pack na nakabalot sa tela nang 15–20 minuto."
+      },
+      {
+        "title": "",
+        "body": "Suportahan nang komportable ang kamay at itaas kung namamaga."
+      },
+      {
+        "title": "",
+        "body": "Bantayan ang sakit, paggalaw at pakiramdam."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang magulang o guardian at magpa-assess kung hindi banayad ang sintomas."
+      }
+    ],
+    "avoid": [
+      "Huwag ilagay ang yelo nang direkta, imasahe ang pasa o balewalain ang matinding sakit.",
+      "Huwag piliting ibaluktot ang wrist, balutin nang mahigpit o bumalik sa laro habang masakit."
+    ],
+    "help_text": "Magpatingin kung matindi ang sakit o pamamaga, limitado ang galaw, namamanhid o namumutla ang mga daliri, o posibleng bali.",
+    "help": [
+      "Humingi agad ng medikal na tulong kung may deformity, hindi makahawak o may sintomas matapos ang malakas na tama."
+    ]
+  },
+  "wrists--wrist-dislocation": {
+    "summary": "Malubhang pinsala kung saan lumihis sa normal na posisyon ang mga butong bumubuo sa kasukasuan ng wrist.",
+    "description": "Malubhang pinsala kung saan lumihis sa normal na posisyon ang mga butong bumubuo sa kasukasuan ng wrist.",
+    "symptoms": [
+      "Nakikitang pagbabago sa hugis ng wrist",
+      "Matinding sakit at pamamaga",
+      "Limitado o hindi maigalaw",
+      "Pangingilig, pamamanhid o panghihina sa kamay"
+    ],
+    "causes": [
+      "Malakas na pagkahulog, sapilitang pagpilipit o malakas na banggaan."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Tumawag sa emergency services o magpa-emergency care agad."
+      },
+      {
+        "title": "",
+        "body": "Huwag galawin ang wrist sa posisyong nadatnan at suportahan nang banayad."
+      },
+      {
+        "title": "",
+        "body": "Alisin lamang ang singsing o bracelet kung madaling tanggalin."
+      },
+      {
+        "title": "",
+        "body": "Tingnan ang kulay, init at pakiramdam ng mga daliri habang naghihintay ng tulong."
+      }
+    ],
+    "avoid": [
+      "Huwag subukang ibalik ang kasukasuan sa puwesto, ituwid o hayaang gamitin ang kamay."
+    ],
+    "help_text": "Lahat ng pinaghihinalaang wrist dislocation ay kailangan ng agarang medical assessment, lalo na kung may pamamanhid, pagbabago ng kulay o bukas na sugat.",
+    "help": []
+  },
+  "wrists--wrist-strain": {
+    "summary": "Labis na pag-unat o maliliit na punit sa kalamnan o tendon na gumagalaw at sumusuporta sa wrist.",
+    "description": "Labis na pag-unat o maliliit na punit sa kalamnan o tendon na gumagalaw at sumusuporta sa wrist.",
+    "symptoms": [
+      "Pananakit o sensitivity",
+      "Sakit sa paulit-ulit na galaw ng wrist",
+      "Bahagyang pamamaga",
+      "Panghihina kapag humahawak"
+    ],
+    "causes": [
+      "Paulit-ulit na pagsusulat, typing, sports, pagbubuhat o biglang sobrang pag-unat."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang paulit-ulit o masakit na aktibidad."
+      },
+      {
+        "title": "",
+        "body": "Ipahinga ang wrist sa komportableng neutral na posisyon."
+      },
+      {
+        "title": "",
+        "body": "Gumamit ng nakabalot na cold pack nang 15–20 minuto kung bagong pinsala."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang nakatatanda kung patuloy ang sakit o nakaaabala sa normal na paggamit."
+      }
+    ],
+    "avoid": [
+      "Huwag ipagpatuloy ang paulit-ulit na galaw habang masakit o piliting mag-stretch."
+    ],
+    "help_text": "Magpatingin kung matindi ang sakit, namamanhid, nanghihina, malaki ang pamamaga o hindi bumubuti ang sintomas.",
+    "help": []
+  },
+  "legs--pulled-hamstring-or-calf-muscle": {
+    "summary": "Strain ng sobrang naunat na muscle fibers sa likod ng hita o calf.",
+    "description": "Strain ng sobrang naunat na muscle fibers sa likod ng hita o calf.",
+    "symptoms": [
+      "Biglang hatak o pananakit",
+      "Pananakit kapag hinahawakan ang kalamnan",
+      "Hirap tumakbo o lumakad nang normal",
+      "Posibleng pamamaga o panghihina"
+    ],
+    "causes": [
+      "Biglang pagsisimula ng sprint, pagtalon, pagbilis, sobrang pag-unat o sports nang walang sapat na warm-up."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil agad ang pagtakbo o ehersisyo."
+      },
+      {
+        "title": "",
+        "body": "Ipahinga ang binti at iwasan ang aktibidad na nagpapalala ng sakit."
+      },
+      {
+        "title": "",
+        "body": "Maglagay ng nakabalot na cold pack nang 15–20 minuto."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang nakatatanda; magpa-assess kung hirap lumakad o matindi ang sakit."
+      }
+    ],
+    "avoid": [
+      "Huwag ipagpatuloy ang pagtakbo, imasahe nang malalim ang kalamnan o pilitin ang masakit na pag-unat."
+    ],
+    "help_text": "Magpatingin kung matindi ang sakit, hindi makatapak, may naramdamang pop na may matinding panghihina o malaking pamamaga.",
+    "help": []
+  },
+  "legs--scraped-leg-skin": {
+    "summary": "Mababaw na gasgas sa binti dahil sa pagkiskis sa magaspang na ibabaw.",
+    "description": "Mababaw na gasgas sa binti dahil sa pagkiskis sa magaspang na ibabaw.",
+    "symptoms": [
+      "Hilaw o mapulang balat",
+      "Hapdi o sensitivity",
+      "Maliliit na patak ng dugo",
+      "Dumi o butil sa gasgas"
+    ],
+    "causes": [
+      "Pagkahulog sa kalsada, playground, damuhan o sports court."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Banlawan sa malinis na umaagos na tubig."
+      },
+      {
+        "title": "",
+        "body": "Diinan nang banayad ng malinis na gauze kung dumudugo."
+      },
+      {
+        "title": "",
+        "body": "Takpan ng malinis na non-stick dressing."
+      },
+      {
+        "title": "",
+        "body": "Panatilihing malinis at palitan ang dressing kung basa o marumi."
+      }
+    ],
+    "avoid": [
+      "Huwag kuskusin nang madiin, kutkutin ang sugat o lagyan ng matapang na kemikal."
+    ],
+    "help_text": "Magpatingin kung malalim o malawak ang gasgas, may nakabaong dumi, hindi mapigil ang pagdurugo o may senyales ng impeksiyon.",
+    "help": []
+  },
+  "legs--overstretched-leg-muscle": {
+    "summary": "Pinsala sa kalamnan dahil sa labis na pag-unat na nagdudulot ng sakit at paninikip.",
+    "description": "Pinsala sa kalamnan dahil sa labis na pag-unat na nagdudulot ng sakit at paninikip.",
+    "symptoms": [
+      "Paninikip o pakiramdam na nahahatak",
+      "Sakit sa paggalaw o pag-unat",
+      "Pananakit kapag hinahawakan ang kalamnan",
+      "Limitadong galaw"
+    ],
+    "causes": [
+      "Biglang pag-abot, splits o flexibility exercises, pagsipa o alanganing paglapag."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil agad ang pag-unat o aktibidad."
+      },
+      {
+        "title": "",
+        "body": "Ipahinga ang binti sa komportableng posisyon."
+      },
+      {
+        "title": "",
+        "body": "Gumamit ng nakabalot na cold pack kung bagong nagsimula ang sakit."
+      },
+      {
+        "title": "",
+        "body": "Bumalik lamang sa banayad na galaw kapag komportable at may gabay ng nakatatanda."
+      }
+    ],
+    "avoid": [
+      "Huwag tumalbog habang nag-stretch, piliting iunat pa ang binti o ipilit ang galaw habang matalim ang sakit."
+    ],
+    "help_text": "Magpatingin kung matindi ang sakit, may pamamaga, panghihina, hirap maglakad o patuloy ang sintomas.",
+    "help": []
+  },
+  "ankles--achilles-tendon-strain": {
+    "summary": "Pinsala dahil sa sobrang pag-unat o pagkasira ng tendon na nag-uugnay sa calf muscles at sakong.",
+    "description": "Pinsala dahil sa sobrang pag-unat o pagkasira ng tendon na nag-uugnay sa calf muscles at sakong.",
+    "symptoms": [
+      "Sakit o sensitivity sa likod ng ankle o sakong",
+      "Pamamaga o paninigas",
+      "Sakit kapag humahakbang o naglalakad",
+      "Panghihina kapag tumitiptoe"
+    ],
+    "causes": [
+      "Biglang sprint, pagtalon, mabilis na pagbabago ng direksyon o paulit-ulit na sobrang paggamit."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang aktibidad at iwasang bigyan ng hindi kailangang bigat ang paa."
+      },
+      {
+        "title": "",
+        "body": "Ipahinga at suportahan ang ankle sa komportableng posisyon."
+      },
+      {
+        "title": "",
+        "body": "Maglagay ng nakabalot na cold pack nang 15–20 minuto."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang nakatatanda at magpa-assess, lalo na kung hirap maglakad."
+      }
+    ],
+    "avoid": [
+      "Huwag piliting iunat o imasahe ang tendon at huwag bumalik sa sports habang masakit."
+    ],
+    "help_text": "Magpa-urgent assessment kung biglang may snap o pop, matinding panghihina, hindi maitulak ang paa sa paghakbang o hindi makalakad nang normal.",
+    "help": []
+  },
+  "ankles--ankle-abrasion": {
+    "summary": "Mababaw na gasgas sa ankle dahil sa pagkiskis o pagdikit sa magaspang na ibabaw.",
+    "description": "Mababaw na gasgas sa ankle dahil sa pagkiskis o pagdikit sa magaspang na ibabaw.",
+    "symptoms": [
+      "Hilaw o mapulang balat",
+      "Hapdi o pananakit",
+      "Maliliit na patak ng dugo",
+      "Hindi komportable sa medyas o sapatos"
+    ],
+    "causes": [
+      "Pagkahulog, pagkiskis sa magaspang na sapatos o pagdikit sa matigas na ibabaw."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Banlawan nang banayad sa malinis na umaagos na tubig."
+      },
+      {
+        "title": "",
+        "body": "Diinan nang banayad kung dumudugo."
+      },
+      {
+        "title": "",
+        "body": "Takpan ng malinis na non-stick dressing."
+      },
+      {
+        "title": "",
+        "body": "Gumamit ng malinis at maluwag na sapatos o iwasan ang pagkiskis hanggang gumaling."
+      }
+    ],
+    "avoid": [
+      "Huwag kuskusin, kutkutin ang gasgas o lagyan ng matapang na kemikal."
+    ],
+    "help_text": "Magpatingin kung malalim, marumi, lalong namumula o namamaga ang sugat, o hindi tumitigil ang pagdurugo.",
+    "help": []
+  },
+  "ankles--ankle-scratch": {
+    "summary": "Mababaw na guhit o maliit na sugat sa balat sa paligid ng ankle.",
+    "description": "Mababaw na guhit o maliit na sugat sa balat sa paligid ng ankle.",
+    "symptoms": [
+      "Manipis na pulang guhit o mababaw na sugat",
+      "Bahagyang hapdi o pangangati",
+      "Kaunting dugo kung may sugat sa balat",
+      "Pananakit sa isang lugar"
+    ],
+    "causes": [
+      "Kuko, halaman, magaspang na sapatos o pagdikit sa magaspang na gilid."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Maghugas ng kamay at banlawan ang gasgas sa malinis na tubig."
+      },
+      {
+        "title": "",
+        "body": "Kung may sugat sa balat, linisin nang banayad at patuyuin sa marahang pagtapik."
+      },
+      {
+        "title": "",
+        "body": "Takpan ng maliit na malinis na dressing kung maaaring makiskis sa sapatos."
+      },
+      {
+        "title": "",
+        "body": "Bantayan ang pamumula, init o likidong lumalabas."
+      }
+    ],
+    "avoid": [
+      "Huwag kamutin nang paulit-ulit, kutkutin ang balat o lagyan ng hindi aprubadong produkto."
+    ],
+    "help_text": "Magpatingin kung malalim ang gasgas, kagat ng hayop o tao, lumalalang pamumula, nana, lagnat o hindi tiyak ang proteksyon laban sa tetanus.",
+    "help": []
+  },
+  "ankles--ankle-tenderness": {
+    "summary": "Sensitivity o hindi komportableng pakiramdam sa paligid ng ankle, minsan matapos ang sobrang paggamit o bahagyang pagkapilipit.",
+    "description": "Sensitivity o hindi komportableng pakiramdam sa paligid ng ankle, minsan matapos ang sobrang paggamit o bahagyang pagkapilipit.",
+    "symptoms": [
+      "Sakit kapag hinahawakan",
+      "Hindi komportable sa paglakad o paggalaw ng ankle",
+      "Bahagyang pamamaga o paninigas",
+      "Pananakit matapos ang aktibidad"
+    ],
+    "causes": [
+      "Paulit-ulit na pagtakbo o pagtalon, bahagyang pagkapilipit, pressure mula sa sapatos o sobrang paggamit."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang aktibidad na nagpapalala ng sakit."
+      },
+      {
+        "title": "",
+        "body": "Ipahinga ang ankle at itaas kung namamaga."
+      },
+      {
+        "title": "",
+        "body": "Maglagay ng nakabalot na cold pack nang 15–20 minuto."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang nakatatanda at bantayan kung nakakakalakad."
+      }
+    ],
+    "avoid": [
+      "Huwag pilitin ang paggalaw, balutin nang mahigpit ang ankle o ipagpatuloy ang sports habang masakit."
+    ],
+    "help_text": "Magpa-assess kung hindi makatapak, malaki ang pamamaga o may deformity, pamamanhid o patuloy na sakit.",
+    "help": []
+  },
+  "ankles--ankle-swelling": {
+    "summary": "Pamamaga sa paligid ng ankle dahil sa pag-ipon ng likido o inflammation matapos ang pinsala o iritasyon.",
+    "description": "Pamamaga sa paligid ng ankle dahil sa pag-ipon ng likido o inflammation matapos ang pinsala o iritasyon.",
+    "symptoms": [
+      "Pamamaga sa paligid ng kasukasuan",
+      "Paninikip o limitadong galaw",
+      "Pananakit kapag hinahawakan o kusang sakit",
+      "Hirap isuot ang karaniwang sapatos"
+    ],
+    "causes": [
+      "Sprain, tama, matagal na pagtayo o iritasyon mula sa sapatos."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang aktibidad at ipahinga ang ankle."
+      },
+      {
+        "title": "",
+        "body": "Itaas ang paa kapag nakaupo o nakahiga."
+      },
+      {
+        "title": "",
+        "body": "Gumamit ng nakabalot na cold pack nang maiikling panahon."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang nakatatanda at magpa-assess kung malaki o walang malinaw na sanhi ang pamamaga."
+      }
+    ],
+    "avoid": [
+      "Huwag imasahe ang bagong pinsalang namamaga, lagyan agad ng init matapos masaktan o piliting tapakan."
+    ],
+    "help_text": "Humingi agad ng tulong kung matindi ang sakit, may deformity, hindi makalakad, manhid o malamig ang mga daliri sa paa, o may pamamaga kasabay ng hirap huminga.",
+    "help": []
+  },
+  "feet-and-toes--arch-strain": {
+    "summary": "Labis na pag-unat o iritasyon ng tissue na sumusuporta sa arko ng paa.",
+    "description": "Labis na pag-unat o iritasyon ng tissue na sumusuporta sa arko ng paa.",
+    "symptoms": [
+      "Pananakit sa ilalim o loob ng paa",
+      "Masakit ang arko kapag hinahawakan",
+      "Hindi komportable matapos maglakad o tumakbo",
+      "Sakit na bumubuti kapag nagpapahinga"
+    ],
+    "causes": [
+      "Matagal na pagtayo, pagtakbo, biglang pagdami ng aktibidad o sapatos na kulang sa suporta."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang aktibidad na nagpapalala ng sakit at ipahinga ang paa."
+      },
+      {
+        "title": "",
+        "body": "Magsuot ng komportable at suportadong sapatos."
+      },
+      {
+        "title": "",
+        "body": "Gumamit ng nakabalot na cold pack nang maiikling panahon kung bagong pananakit."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang nakatatanda kung nakaaapekto sa paglakad o patuloy ang sakit."
+      }
+    ],
+    "avoid": [
+      "Huwag tumakbo habang masakit, maglakad nang nakapaa sa matigas na ibabaw kung masakit, o imasahe nang malakas ang arko."
+    ],
+    "help_text": "Magpa-assess kung matindi ang sakit, may pamamaga, hindi makatapak o patuloy ang sintomas.",
+    "help": []
+  },
+  "feet-and-toes--torn-toenail": {
+    "summary": "Kuko sa paa na nahati, umangat o bahagyang napunit matapos maipit o masaktan.",
+    "description": "Kuko sa paa na nahati, umangat o bahagyang napunit matapos maipit o masaktan.",
+    "symptoms": [
+      "Pananakit sa paligid ng kuko",
+      "Nahati o nakaangat na gilid ng kuko",
+      "Kaunting pagdurugo",
+      "Masakit kapag nagsusuot ng sapatos"
+    ],
+    "causes": [
+      "Pagkabangga ng daliri sa paa, pagkahulog ng mabigat na bagay sa paa o paulit-ulit na pressure mula sa sapatos."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang aktibidad at maupo."
+      },
+      {
+        "title": "",
+        "body": "Kung dumudugo, diinan nang banayad gamit ang malinis na gauze."
+      },
+      {
+        "title": "",
+        "body": "Banlawan nang banayad sa malinis na tubig at takpan ng sterile dressing."
+      },
+      {
+        "title": "",
+        "body": "Huwag hilahin ang nakakabit na kuko; sabihan ang nakatatanda at magpa-assess kung malaki ang punit."
+      }
+    ],
+    "avoid": [
+      "Huwag punitin ang nakakabit na kuko, hukayin sa ilalim o balutin nang mahigpit ang daliri sa paa."
+    ],
+    "help_text": "Magpatingin kung napunit malapit sa base ang kuko, matindi ang sakit, malakas ang pagdurugo, posibleng bali o may senyales ng impeksiyon.",
+    "help": []
+  },
+  "feet-and-toes--stubbed-toe": {
+    "summary": "Pinsala sa daliri sa paa dahil sa pagkabangga sa bagay na maaaring makaapekto sa tissue o buto.",
+    "description": "Pinsala sa daliri sa paa dahil sa pagkabangga sa bagay na maaaring makaapekto sa tissue o buto.",
+    "symptoms": [
+      "Biglang pananakit",
+      "Pananakit kapag hinahawakan at pamamaga",
+      "Hirap maglakad nang komportable",
+      "Posibleng pagbabago ng kulay"
+    ],
+    "causes": [
+      "Pagkabangga sa furniture, pader, sports equipment o ibang matigas na bagay."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Itigil ang paglakad at ipahinga ang paa."
+      },
+      {
+        "title": "",
+        "body": "Maglagay ng cold pack na nakabalot sa tela nang 15–20 minuto."
+      },
+      {
+        "title": "",
+        "body": "Itaas ang paa kung namamaga."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang nakatatanda at iwasang diinan ang daliri sa paa hanggang bumuti ang sakit."
+      }
+    ],
+    "avoid": [
+      "Huwag piliting ituwid ang daliri, imasahe o tapalan nang mahigpit nang walang gabay."
+    ],
+    "help_text": "Magpa-assess kung matindi ang sakit, may deformity, pamamanhid, bukas na sugat o hirap makatapak.",
+    "help": []
+  },
+  "feet-and-toes--pinched-foot": {
+    "summary": "Pinsala dahil sa pressure kapag naipit ang paa sa pagitan ng mga bagay o nadiinan ng mabigat na bagay.",
+    "description": "Pinsala dahil sa pressure kapag naipit ang paa sa pagitan ng mga bagay o nadiinan ng mabigat na bagay.",
+    "symptoms": [
+      "Sakit o sensitivity",
+      "Pamamaga",
+      "Hirap tumayo o maglakad",
+      "Posibleng pagbabago ng kulay o pamamanhid"
+    ],
+    "causes": [
+      "Pagkahulog ng mabigat na bagay sa paa, pagkaipit sa ilalim ng equipment o pagsara ng pinto o gumagalaw na bagay sa paa."
+    ],
+    "steps": [
+      {
+        "title": "",
+        "body": "Lumayo sa pinagmumulan ng pressure at itigil ang aktibidad."
+      },
+      {
+        "title": "",
+        "body": "Alisin nang maingat ang sapatos kung hindi nakadikit at pinapayagan ng pamamaga."
+      },
+      {
+        "title": "",
+        "body": "Ipahinga at itaas ang paa; maglagay ng nakabalot na cold pack."
+      },
+      {
+        "title": "",
+        "body": "Sabihan ang nakatatanda at magpa-assess matapos ang malakas na pagkaipit."
+      }
+    ],
+    "avoid": [
+      "Huwag ipilit ang paa sa sapatos, imasahe ang bahagi o lakaran kung masakit."
+    ],
+    "help_text": "Humingi agad ng tulong kung matindi ang sakit, hindi makatapak, may deformity, pamamanhid, maputla o malamig na daliri sa paa o bukas na sugat.",
+    "help": []
+  },
+  "head--bump-or-swelling-on-the-head-hematoma-goose-egg": {
+    "summary": "Pag-ipon ng dugo at likido sa ilalim ng balat ng ulo dahil sa pumutok na maliliit na daluyan ng dugo matapos ang tama. Maraming daluyan ng dugo at maliit ang espasyo sa pagitan ng balat at bungo, kaya mabilis magkaroon ng nakaumbok na bukol kahit banayad ang tama. Karamihan ng scalp hematoma ay mababaw at hindi pinsala sa utak.",
+    "description": "Pag-ipon ng dugo at likido sa ilalim ng balat ng ulo dahil sa pumutok na maliliit na daluyan ng dugo matapos ang tama. Maraming daluyan ng dugo at maliit ang espasyo sa pagitan ng balat at bungo, kaya mabilis magkaroon ng nakaumbok na bukol kahit banayad ang tama. Karamihan ng scalp hematoma ay mababaw at hindi pinsala sa utak.",
+    "symptoms": [
+      "Nakikitang nakaumbok, matigas o medyo malambot na bukol sa tinamaang lugar.",
+      "Pananakit kapag hinahawakan, pumipintig o masakit sa isang lugar.",
+      "Namumula sa simula at nagiging madilim na asul, lila o dilaw-berdeng pasa sa loob ng ilang araw.",
+      "Banayad na sakit ng ulo malapit sa bukol."
+    ],
+    "causes": [
+      "Pagkatisod sa hagdan o hallway, pagkabangga sa bukas na locker, mesa o ulo ng ibang estudyante habang naglalaro."
+    ],
+    "steps": [
+      {
+        "title": "Itigil ang aktibidad at suriin",
+        "body": "Paupuin o pahigain nang kalmado. Tiyaking alerto, malinaw magsalita, walang sakit sa leeg o malubhang sintomas."
+      },
+      {
+        "title": "Tingnan kung may bukas na sugat",
+        "body": "Tingnan nang banayad kung may hiwa o pagdurugo. Kung may sugat sa balat, linisin nang banayad gamit ang mild soap at tubig, saka diinan nang tuloy-tuloy at maingat gamit ang sterile gauze o malinis na tela sa loob ng 10 minuto hanggang tumigil ang dugo."
+      },
+      {
+        "title": "Cold compress",
+        "body": "Ibalot ang ice pack, cold pack o bag ng frozen vegetables sa malinis na tela o tuwalya. Huwag idikit ang yelo sa balat. Idampi nang banayad sa bukol nang 15–20 minuto."
+      },
+      {
+        "title": "Magpahinga at ulitin",
+        "body": "Alisin ang cold pack nang hindi bababa sa 30–60 minuto bago ulitin. Ulitin kung kailangan sa unang 24–48 oras."
+      },
+      {
+        "title": "Banayad na sakit (kung aprubado)",
+        "body": "Kung aprubado ng healthcare provider o magulang/guardian, maaaring gumamit ng acetaminophen (paracetamol) para sa banayad na sakit."
+      },
+      {
+        "title": "Bantayang mabuti",
+        "body": "Bantayang mabuti nang hindi bababa sa 30 minuto sa paaralan. Sabihan ang magulang/guardian na bantayan sa susunod na 24–48 oras para sa nahuling sintomas ng concussion."
+      }
+    ],
+    "avoid": [
+      "Huwag ilagay ang yelo nang direkta sa balat dahil maaaring magdulot ng cold burn o frostbite.",
+      "Huwag diinan ang bukol kung pinaghihinalaang may bali sa bungo, gaya ng malambot o lubog na bahagi o malakas na tama.",
+      "Huwag magbigay ng NSAID o aspirin (ibuprofen, naproxen o aspirin) sa unang 24–48 oras maliban kung iniutos ng doktor dahil maaaring lumala ang pasa o pagdurugo sa loob.",
+      "Huwag hayaang bumalik sa magaspang na laro o sports sa parehong araw, lalo na kung posibleng concussion.",
+      "Huwag imasahe o kuskusin ang bukol dahil maaaring lumala ang pagdurugo sa ilalim ng balat."
+    ],
+    "help_text": "",
+    "help": [
+      "Nawalan ng malay kahit sandali, hindi magising o sobrang antok.",
+      "Paulit-ulit na pagsusuka o tuloy-tuloy na pagduduwal.",
+      "Sakit ng ulo na mabilis lumalala o hindi nawawala.",
+      "Pagkalito, hindi malinaw na pagsasalita, pagkawala ng memorya o kakaibang asal/pagkabalisa.",
+      "Pagkahilo, kawalan ng balanse, panghihina, pamamanhid o hirap kumilos.",
+      "Hindi magkapantay na pupil, malabo o dobleng paningin.",
+      "Seizure o kombulsyon.",
+      "Malinaw na likido o dugo mula sa ilong o tainga, o pasa sa likod ng tainga o paligid ng mata.",
+      "Nakikitang lubog sa bungo o pagdurugong hindi tumitigil matapos ang 10 minutong direct pressure."
+    ]
+  },
+  "head--scalp-cuts-lacerations": {
+    "summary": "Hiwa o punit sa balat ng ulo. Maraming daluyan ng dugo na malapit sa ibabaw ng scalp, kaya kahit maliit o mababaw na hiwa ay maaaring dumugo nang malakas.",
+    "description": "Hiwa o punit sa balat ng ulo. Maraming daluyan ng dugo na malapit sa ibabaw ng scalp, kaya kahit maliit o mababaw na hiwa ay maaaring dumugo nang malakas.",
+    "symptoms": [
+      "Malakas o mabilis na pagdurugo mula sa scalp na mabilis bumabasa sa buhok.",
+      "Nakikitang hiwa, punit o nakabukang sugat.",
+      "Matalim na sakit, hapdi o pagpintig sa paligid ng sugat.",
+      "Pamamaga o pamumula sa gilid ng hiwa."
+    ],
+    "causes": [
+      "Pagkahulog sa matulis na gilid ng mesa, bleachers, playground equipment o semento."
+    ],
+    "steps": [
+      {
+        "title": "Protektahan ang sarili at pakalmahin ang estudyante",
+        "body": "Magsuot ng disposable medical gloves kung mayroon. Paupuin o pahigain ang estudyante na bahagyang nakataas ang ulo at balikat upang mabawasan ang pagdurugo."
+      },
+      {
+        "title": "Tingnan kung may mas malalim na pinsala",
+        "body": "Tingnan sandali kung may nakabaong bagay tulad ng salamin o kahoy o lubog sa bungo bago diinan."
+      },
+      {
+        "title": "Direct pressure",
+        "body": "Ilagay ang sterile gauze o malinis na tuyong tela sa hiwa at diinan nang 10–15 minuto nang hindi iniaangat para silipin. Kung nabasa ng dugo, patungan ng isa pang pad."
+      },
+      {
+        "title": "Linisin ang sugat",
+        "body": "Kapag humina o tumigil ang dugo, banlawan nang banayad ng malinis na maligamgam na tubig o sterile saline at mild soap upang maalis ang dumi at buhok. Patuyuin ng malinis na gauze."
+      },
+      {
+        "title": "Protektahan at takpan",
+        "body": "Lagyan ng manipis na plain petroleum jelly o over-the-counter antibiotic ointment kung pinapayagan ng school policy. Takpan ng sterile adhesive bandage o gauze na nakakabit sa medical tape o rolled bandage."
+      },
+      {
+        "title": "Cold pack",
+        "body": "Idampi ang ice pack na nakabalot sa tela sa dressing nang 15–20 minuto para sa sakit at pamamaga."
+      },
+      {
+        "title": "Bantayan ang concussion",
+        "body": "Bantayan nang mabuti ang pagkahilo, pagkalito o pagduduwal nang hindi bababa sa 30 minuto at sabihan ang magulang/guardian."
+      }
+    ],
+    "avoid": [
+      "Huwag alisin ang nakabaong salamin, metal o splinter. Suportahan ang paligid nito at humingi ng emergency medical care.",
+      "Huwag direktang diinan kung posibleng bali ang bungo, malambot o lubog ang buto o malakas ang tama. Takpan nang maluwag ng sterile gauze.",
+      "Huwag paulit-ulit na iangat ang gauze para silipin dahil nasisira ang namumuong dugo.",
+      "Huwag direktang gumamit ng hydrogen peroxide, alcohol o iodine sa malalim na hiwa dahil naiirita ang tissue at bumabagal ang paggaling.",
+      "Huwag ahitin ang buhok sa paligid ng hiwa; hayaan ang medical professional kung kailangan ng stitches."
+    ],
+    "help_text": "",
+    "help": [
+      "Hindi tumitigil ang dugo matapos ang 10–15 minutong tuloy-tuloy na direct pressure, o bumubulwak ang dugo.",
+      "Malalim, nakabuka, mahaba nang higit sa 1.2 cm o punit-punit ang gilid at posibleng kailangan ng stitches o skin glue.",
+      "Hindi madaling maalis sa pagbanlaw ang dumi, graba, salamin o debris.",
+      "Hindi updated ang tetanus vaccine (mahigit 5 taon sa maruming sugat o 10 taon sa malinis na sugat).",
+      "Senyales ng impeksiyon sa susunod na mga araw gaya ng lumalalang pamumula, init, nana, sakit o lagnat.",
+      "Tumawag agad sa emergency services kung may red flags sa ulo gaya ng pagkawala ng malay, paulit-ulit na pagsusuka, pagkalito, hindi malinaw na pagsasalita, hindi pantay na pupil o malinaw na likido/dugo sa ilong o tainga."
+    ]
+  },
+  "head--scalp-bruises-contusions": {
+    "summary": "Pinsala sa maliliit na daluyan ng dugo (capillaries) sa ilalim ng balat ng ulo matapos ang tama. Naiipon ang dugo sa ilalim ng balat nang walang malaking nakaumbok na bukol o bukas na sugat.",
+    "description": "Pinsala sa maliliit na daluyan ng dugo (capillaries) sa ilalim ng balat ng ulo matapos ang tama. Naiipon ang dugo sa ilalim ng balat nang walang malaking nakaumbok na bukol o bukas na sugat.",
+    "symptoms": [
+      "Pagbabago ng kulay mula pula o pink hanggang asul-lila at dilaw-berde habang gumagaling, madalas natatakpan ng buhok.",
+      "Pananakit o mapurol na sakit kapag sinusuklay ang buhok o hinahawakan.",
+      "Bahagyang patag na pamamaga o paninikip ng scalp."
+    ],
+    "causes": [
+      "Direktang tama ng bola sa PE, banayad na pagkahulog o pagkabangga ng ulo sa pader o upuan."
+    ],
+    "steps": [
+      {
+        "title": "Itigil ang aktibidad at suriin",
+        "body": "Paupuin nang tahimik at tiyaking alerto, oriented, walang sakit sa leeg o pagkahilo."
+      },
+      {
+        "title": "Tingnan ang scalp",
+        "body": "Hawiin nang banayad ang buhok upang matiyak na buo ang balat at walang nakatagong hiwa o deformity sa bungo."
+      },
+      {
+        "title": "Cold compress",
+        "body": "Ibalot ang ice pack o cold compress sa malinis na tela at idampi sa pasa nang 15–20 minuto."
+      },
+      {
+        "title": "Ulitin ang cold therapy",
+        "body": "Alisin nang hindi bababa sa 30–60 minuto, saka ulitin kung kailangan sa unang 24–48 oras para sa pasa at sakit."
+      },
+      {
+        "title": "Banayad na sakit (kung aprubado)",
+        "body": "Kung may pahintulot ng magulang/guardian o medical order ng school, maaaring magbigay ng acetaminophen (paracetamol) para sa banayad na pananakit."
+      },
+      {
+        "title": "Bantayan at magpaalam",
+        "body": "Bantayan nang 30 minuto para sa delayed concussion symptoms at sabihan ang magulang/guardian para sa patuloy na pagmamasid sa bahay."
+      }
+    ],
+    "avoid": [
+      "Huwag idikit ang yelo sa balat dahil maaaring makapinsala.",
+      "Huwag imasahe, kuskusin o lagyan ng init sa unang 48 oras dahil maaaring lumala ang pasa.",
+      "Huwag magbigay ng aspirin o NSAID gaya ng ibuprofen sa unang 24–48 oras nang walang medikal na payo dahil maaaring lumala ang pagdurugo sa ilalim ng balat.",
+      "Huwag balewalain ang banayad na tama kung mukhang tulala o kakaiba ang kilos; posible ang concussion kahit hindi malakas ang tama."
+    ],
+    "help_text": "",
+    "help": [
+      "Humingi agad ng emergency care kung may pagkawala ng malay, lumalalang sakit ng ulo, paulit-ulit na pagsusuka, pagkalito, hindi malinaw na pagsasalita, antok, problema sa balanse o paningin.",
+      "Magpatingin kung mabilis kumalat ang pasa, malaki ang pamamaga o mainit, o umiinom ng blood thinner o may bleeding disorder."
+    ]
+  },
+  "head--scalp-scrapes-abrasions": {
+    "summary": "Mababaw na sugat dahil sa pagkiskis na nag-aalis ng ibabaw ng balat ng ulo (epidermis), nalalantad ang nerve endings at maliliit na capillaries nang hindi malalim ang sugat.",
+    "description": "Mababaw na sugat dahil sa pagkiskis na nag-aalis ng ibabaw ng balat ng ulo (epidermis), nalalantad ang nerve endings at maliliit na capillaries nang hindi malalim ang sugat.",
+    "symptoms": [
+      "Hilaw, mapula o magaspang na bahagi ng scalp.",
+      "Mabagal na paglabas ng dugo at malinaw na likido sa halip na malakas na pagdurugo.",
+      "Hapdi, init o sakit lalo kapag hinahawakan o nahahanginan.",
+      "Nakabaong dumi, buhangin, alikabok o graba sa gasgas."
+    ],
+    "causes": [
+      "Pagkadulas o pagkahulog sa magaspang na semento, gym floor o graba sa recess o sports."
+    ],
+    "steps": [
+      {
+        "title": "Maghugas ng kamay / magsuot ng gloves",
+        "body": "Magsuot ng malinis na disposable gloves at paupuin sa maliwanag na lugar."
+      },
+      {
+        "title": "Patigilin ang banayad na pagdurugo",
+        "body": "Diinan nang banayad ng malinis na gauze o tela nang 5–10 minuto hanggang tumigil ang pagdurugo."
+      },
+      {
+        "title": "Banlawan ang dumi",
+        "body": "Banlawan nang mabuti sa malamig o maligamgam na umaagos na tubig o sterile saline nang ilang minuto para maalis ang dumi. Gumamit ng mild soap sa paligid."
+      },
+      {
+        "title": "Alisin ang maluwag na debris",
+        "body": "Kung may maliit na natitirang dumi sa ibabaw, gumamit ng malinis na tweezers na pinunasan ng alcohol upang banayad na maalis ang nakikitang debris."
+      },
+      {
+        "title": "Panatilihing protektado",
+        "body": "Lagyan ng manipis na plain petroleum jelly o antibiotic ointment kung pinapayagan upang hindi matuyo, mabiyak o dumikit sa buhok."
+      },
+      {
+        "title": "Takpan kung kailangan",
+        "body": "Kung may lumalabas na likido o madaling madumihan, takpan ng sterile non-stick gauze at ikabit sa medical tape o bandage wrap. Palitan araw-araw o kapag basa o marumi."
+      },
+      {
+        "title": "Bantayan ang sintomas sa ulo",
+        "body": "Dahil madalas dulot ng pagkahulog ang gasgas, bantayan nang 30 minuto para sa senyales ng concussion."
+      }
+    ],
+    "avoid": [
+      "Huwag kuskusin nang madiin gamit ang washcloth, brush o cotton ball dahil nasisira ang gumagaling na tissue at naiiwan ang hibla.",
+      "Huwag lagyan ng hydrogen peroxide, alcohol o iodine ang hilaw na gasgas dahil napipinsala ang tissue.",
+      "Huwag hukayin ang malalim na graba o tar; ipaubaya sa doktor.",
+      "Huwag idikit ang tape sa buhok o hilaw na balat. Gumamit ng non-stick pad at maingat na balutin o i-tape."
+    ],
+    "help_text": "",
+    "help": [
+      "Magpatingin sa doktor o Urgent Care kung:",
+      "May nakabaong dumi, graba o debris matapos banayad na linisin.",
+      "Malawak ang gasgas o patuloy ang dugo matapos ang 10–15 minutong banayad na pressure.",
+      "Hindi updated ang tetanus vaccine, lalo na kung nahulog sa lupa, graba o semento sa labas.",
+      "May senyales ng impeksiyon sa susunod na araw: kumakalat na pamumula, pamamaga, init, nana, pulang guhit o lagnat.",
+      "Tumawag agad sa emergency services kung may senyales ng concussion o pinsala sa utak, gaya ng pagkawala ng malay, paulit-ulit na pagsusuka, matinding sakit ng ulo, pagkalito o pagkahilo."
+    ]
+  },
+  "head--concussion": {
+    "summary": "Mild traumatic brain injury (mTBI) dahil sa tama o biglang pag-uga ng ulo o katawan na nagpapagalaw nang mabilis sa utak sa loob ng bungo. Nauunat ang brain cells at nagkakaroon ng pansamantalang pagbabago sa chemistry ng utak. Hindi kailangang mawalan ng malay o magkaroon ng bukol para magkaroon ng concussion.",
+    "description": "Mild traumatic brain injury (mTBI) dahil sa tama o biglang pag-uga ng ulo o katawan na nagpapagalaw nang mabilis sa utak sa loob ng bungo. Nauunat ang brain cells at nagkakaroon ng pansamantalang pagbabago sa chemistry ng utak. Hindi kailangang mawalan ng malay o magkaroon ng bukol para magkaroon ng concussion.",
+    "symptoms": [
+      "Pisikal: Sakit o pressure sa ulo, pagduduwal o pagsusuka, pagkahilo o problema sa balanse, malabo o dobleng paningin, sensitivity sa liwanag o ingay, pagkapagod o antok.",
+      "Pag-iisip at memorya: Hirap mag-focus o makaalala, pagkalito, pakiramdam na lutang, mabagal na reaksyon o pagkalimot ng nangyari bago o matapos ang tama.",
+      "Emosyon: Hindi karaniwang iritable, malungkot, kinakabahan o madaling mainis.",
+      "Napapansin ng staff o kaklase: Tulala, mabagal sumagot, paulit-ulit na tanong, hirap kumilos o nawalan ng malay kahit sandali. Maaaring lumabas agad o makalipas ang ilang oras."
+    ],
+    "causes": [
+      "Banggaan sa sports o recess, malakas na pagkahulog o pag-uga ng ulo o katawan kahit walang direktang tama sa ulo o pagkawala ng malay."
+    ],
+    "steps": [
+      {
+        "title": "Itigil agad ang paglalaro",
+        "body": "Itigil agad ang lahat ng pisikal na aktibidad, PE, recess o sports. Huwag bumalik sa laro sa parehong araw."
+      },
+      {
+        "title": "Panatilihing kalmado at hindi gumagalaw",
+        "body": "Paupuin o pahigain sa tahimik at madilim-dilim na silid gaya ng school clinic. Huwag galawin ang ulo at leeg kung pinaghihinalaang may pinsala sa leeg o gulugod."
+      },
+      {
+        "title": "Suriin ang red flags",
+        "body": "Suriin ang pagtugon, paghinga, pagsasalita, laki ng pupil at balanse. Tumawag agad sa emergency services kung may danger signs."
+      },
+      {
+        "title": "Huwag iwanang mag-isa",
+        "body": "Huwag iwanang mag-isa sa unang ilang oras. Bantayan ang paglala ng sintomas bawat 15–30 minuto."
+      },
+      {
+        "title": "Sabihan ang magulang at idokumento",
+        "body": "Kontakin agad ang magulang/guardian, ipaliwanag ang nangyari at ibigay ang nakasulat na sintomas para sa medical evaluation at pagmamasid sa bahay."
+      },
+      {
+        "title": "Medical clearance bago bumalik",
+        "body": "Kailangan ang nakasulat na clearance ng qualified healthcare professional at unti-unting return-to-learn at return-to-play protocol bago bumalik sa sports o mabigat na aktibidad."
+      }
+    ],
+    "avoid": [
+      "Huwag bumalik sa sports o pisikal na laro sa parehong araw. Ang pangalawang tama bago gumaling ang utak ay maaaring magdulot ng mapanganib at posibleng nakamamatay na brain swelling.",
+      "Huwag magbigay ng ibuprofen, aspirin o acetaminophen agad nang walang pagsusuri ng doktor dahil maaaring matakpan ang lumalalang sintomas.",
+      "Iwasan ang maliwanag na screen, malakas na ingay o mabigat na schoolwork habang may acute symptoms.",
+      "Huwag iwanang walang bantay o hayaang umuwi o magmaneho nang mag-isa.",
+      "Huwag piliting gisingin bawat oras matapos payagan ng doktor na matulog; bantayan paminsan-minsan ang normal na paghinga at kulay at kung normal na magigising kung inaantok sa unang panahon."
+    ],
+    "help_text": "",
+    "help": [
+      "Tumawag sa emergency services o pumunta agad sa ER kung may alinmang danger sign:",
+      "Nawalan ng malay kahit ilang segundo o hindi magising.",
+      "Hindi pantay na pupil.",
+      "Sakit ng ulo na patuloy lumalala at hindi nawawala.",
+      "Paulit-ulit na pagsusuka o tuloy-tuloy na pagduduwal.",
+      "Hindi malinaw na pagsasalita, panghihina, pamamanhid o mahinang coordination.",
+      "Lumalalang pagkalito, pagkabalisa, agitation o kakaibang asal.",
+      "Seizure o kombulsyon.",
+      "Malinaw na likido o dugo mula sa ilong o tainga.",
+      "Magpatingin sa healthcare provider sa loob ng 24–48 oras para sa pinaghihinalaang concussion, kahit banayad at walang emergency signs, upang masuri at makagawa ng ligtas na recovery plan."
+    ]
+  },
+  "shoulders-and-arms--shoulder-sprain": {
+    "summary": "Labis na pag-unat o pagkapunit ng matitibay na ligament na nagdurugtong sa mga buto ng balikat. Madalas apektado ang AC joint kung saan nagtatagpo ang collarbone (clavicle) at pinakamataas na bahagi ng shoulder blade (acromion), tinatawag na shoulder separation.",
+    "description": "Labis na pag-unat o pagkapunit ng matitibay na ligament na nagdurugtong sa mga buto ng balikat. Madalas apektado ang AC joint kung saan nagtatagpo ang collarbone (clavicle) at pinakamataas na bahagi ng shoulder blade (acromion), tinatawag na shoulder separation.",
+    "symptoms": [
+      "Matalim na sakit sa itaas o harap ng balikat.",
+      "Pamamaga at pananakit sa AC joint, dulo ng collarbone.",
+      "Lumalalang sakit kapag inaabot ang braso sa kabilang dibdib, nakahiga sa nasaktang tagiliran o nagbubuhat.",
+      "Pasa sa itaas ng balikat sa loob ng 24–48 oras.",
+      "Sa mas malubhang sprain, nakikitang bukol o deformity sa itaas ng balikat dahil umangat ang collarbone."
+    ],
+    "causes": [
+      "Direktang pagkahulog sa dulo ng balikat, karaniwan sa cycling, skiing, football o soccer.",
+      "Pagkahulog sa nakaunat na kamay o siko.",
+      "Direktang tama o banggaan sa itaas o gilid ng balikat."
+    ],
+    "steps": [
+      {
+        "title": "Itigil ang aktibidad at suportahan",
+        "body": "Itigil agad ang laro o trabaho. Suportahan ang braso sa sling o hawakan nang banayad ang forearm sa dibdib upang mabawasan ang bigat sa nasaktang ligament."
+      },
+      {
+        "title": "Cold compress",
+        "body": "Ibalot ang ice pack o frozen peas sa malinis na tuwalya at ilagay sa masakit na balikat nang 15–20 minuto bawat 2–3 oras sa unang 48 oras."
+      },
+      {
+        "title": "Banayad na compression kung angkop",
+        "body": "Maaaring makatulong ang elastic wrap o figure-eight shoulder wrap sa pamamaga kung hindi nakakahadlang sa sirkulasyon."
+      },
+      {
+        "title": "Itaas ang itaas na katawan",
+        "body": "Itaas ang itaas na katawan gamit ang dagdag na unan habang nagpapahinga o natutulog upang mabawasan ang pagpintig at fluid buildup."
+      },
+      {
+        "title": "Pangangasiwa sa sakit",
+        "body": "Maaaring gumamit ng over-the-counter anti-inflammatory medicine gaya ng ibuprofen o acetaminophen kung ligtas para sa tao."
+      }
+    ],
+    "avoid": [
+      "Huwag magbuhat, humila o tumulak nang malakas o umabot sa kabilang bahagi ng katawan habang gumagaling.",
+      "Huwag subukang idiin ang nakaangat na collarbone.",
+      "Huwag maglagay ng init sa unang 48 oras ng acute sprain.",
+      "Huwag balutin nang mahigpit ang braso o dibdib; regular na tingnan ang init, normal na kulay at pakiramdam ng daliri.",
+      "Huwag matulog sa apektadong tagiliran o piliting iunat o imasahe ang kasukasuan sa acute phase."
+    ],
+    "help_text": "Magpa-urgent medical evaluation at X-ray kung may alinman sa mga sumusunod:",
+    "help": [
+      "Kapansin-pansing bukol, deformity o lumubog na balikat.",
+      "Matinding sakit o hindi maigalaw ang braso o balikat.",
+      "Pamamanhid, pangingilig, lamig o maputla/asul na kulay ng braso, kamay o daliri.",
+      "Hindi bumubuti ang sakit at pamamaga matapos ang 3–5 araw ng pahinga at yelo."
+    ]
+  },
+  "shoulders-and-arms--arm-cuts-lacerations-abrasions": {
+    "description": "Hiwa o punit sa balat ng braso. Puwedeng mababaw na gasgas o malalim na sugat na umabot sa taba, kalamnan, litid o ugat ng dugo.",
+    "summary": "Hiwa o gasgas sa braso na puwedeng mababaw o malalim.",
+    "symptoms": [
+      "May nakikitang hiwa, bukas na sugat o gasgas.",
+      "Dumudugo. Kaunti lang sa mababaw na hiwa, pero tuloy-tuloy o bumubulwak sa malalim na sugat.",
+      "Masakit, mahapdi at namumula ang paligid ng sugat."
+    ],
+    "causes": [
+      "Kutsilyo, basag na salamin, matalim na metal, pagkahulog sa magaspang na daan o aksidente sa kagamitan."
+    ],
+    "steps": [
+      {
+        "title": "Hugasan ang kamay",
+        "body": "Hugasan ang kamay gamit ang sabon at tubig o magsuot ng malinis na disposable gloves bago hawakan ang sugat."
+      },
+      {
+        "title": "Patigilin ang dugo",
+        "body": "Diinan nang maayos at tuloy-tuloy ang hiwa gamit ang sterile na gauze o malinis na tela sa loob ng 5 hanggang 10 minuto. Huwag iangat para silipin. Itaas ang braso nang mas mataas sa puso."
+      },
+      {
+        "title": "Linisin ang sugat",
+        "body": "Kapag tumigil ang dugo, banlawan nang dahan-dahan sa malamig-lamig o maligamgam na dumadaloy na tubig sa loob ng ilang minuto. Hugasan ng banayad na sabon ang balat sa paligid."
+      },
+      {
+        "title": "Alisin ang dumi sa ibabaw",
+        "body": "Gumamit ng sipit na nilinis ng rubbing alcohol para sa maliliit na piraso ng salamin o graba na nasa ibabaw lamang."
+      },
+      {
+        "title": "Takpan ang sugat",
+        "body": "Ayon sa gabay, maglagay ng manipis na plain petroleum jelly o antibiotic ointment para hindi matuyo ang sugat. Takpan ng sterile na bandage o gauze na hindi dumidikit sa sugat at lagyan ng medical tape."
+      },
+      {
+        "title": "Palitan ang pantakip",
+        "body": "Palitan araw-araw o kapag nabasa o nadumihan."
+      }
+    ],
+    "avoid": [
+      "Huwag ibuhos ang hydrogen peroxide, rubbing alcohol o iodine sa bukas na sugat. Nakakasira ito ng balat na naghihilom.",
+      "Huwag hukayin ang sugat para alisin ang nakabaong bagay.",
+      "Huwag alisin ang pantakip na basang-basa ng dugo. Magdagdag ng malinis na pad sa ibabaw at patuloy na diinan."
+    ],
+    "help_text": "Magpatingin agad kung hindi tumigil ang dugo matapos ang 10 minuto ng tuloy-tuloy na pagdiin, bumubulwak ang dugo, lampas ¼ pulgada ang lalim o nakabuka ang sugat (baka kailangan ng tahi), namamanhid o hindi maigalaw ang daliri, galing sa marumi o kalawangin na bagay (panganib ng tetanus), o may palatandaan ng impeksyon tulad ng kumakalat na pamumula, nana, init o lagnat.",
+    "help": []
+  },
+  "shoulders-and-arms--shoulder-bruise": {
+    "description": "Nagkakaroon ng pasa sa balikat kapag natamaan ito at nasira ang maliliit na ugat ng dugo sa balat, taba o kalamnan sa ibabaw ng balikat, kahit hindi nabutas ang balat o nabali ang buto. Karaniwang nawawala ang simpleng pasa habang unti-unting sinisipsip ng katawan ang naipong dugo.",
+    "summary": "Pasa sa balikat dahil sa pagtama ng matigas na bagay.",
+    "symptoms": [
+      "Pula, lila, asul o berdeng dilaw ang balat sa balikat o labas ng itaas na braso.",
+      "Masakit o mahapdi kapag hinawakan o nahigaan ang bahagi.",
+      "Bahagya o katamtamang pamamaga o paninigas.",
+      "Normal ang hugis at galaw ng balikat kahit medyo masakit o masikip.",
+      "Panandaliang paninigas ng kalamnan sa balikat o itaas ng likod."
+    ],
+    "causes": [
+      "Pagkabangga sa sports, tama ng bola, patpat o kagamitan.",
+      "Pagkabangga sa pinto, kasangkapan o matigas na sulok.",
+      "Bahagyang pagkahulog sa gilid ng balikat.",
+      "Malakas na puwersa o bigat ng strap o kagamitan."
+    ],
+    "steps": [
+      {
+        "title": "Tingnan ang hugis at galaw",
+        "body": "Dahan-dahang tingnan kung magkapareho ang hugis ng dalawang balikat at kung normal na naigagalaw ang braso at nararamdaman ang mga daliri."
+      },
+      {
+        "title": "Cold compress",
+        "body": "Balutin ang ice pack o malamig na tela ng malinis na tuwalya. Ilagay nang marahan sa pasa nang 15 hanggang 20 minuto sa bawat pagkakataon sa unang 24 hanggang 48 oras."
+      },
+      {
+        "title": "Ipahinga",
+        "body": "Iwasang matamaan ulit, magsuot ng mabigat na backpack strap o humiga sa apektadong balikat sa unang mga araw."
+      },
+      {
+        "title": "Dahan-dahang igalaw",
+        "body": "Kapag humupa ang sakit, igalaw nang marahan ang braso sa normal na paraan basta komportable upang hindi manigas ang balikat."
+      },
+      {
+        "title": "Para sa kirot",
+        "body": "Kung kailangan at ligtas sa tao, ayon sa gabay, maaaring gumamit ng acetaminophen. Iwasan ang aspirin pagkatapos matamaan kung lumalaki pa ang pasa."
+      },
+      {
+        "title": "",
+        "body": "Suportahan ang balikat gamit ang unan habang nagpapahinga. Makalipas ang 48 oras, kung hindi na lumalaki ang pamamaga, puwedeng mag-warm compress nang 15 minuto."
+      }
+    ],
+    "avoid": [
+      "Huwag direktang ilapat ang yelo sa balat. Balutin muna ito ng tela.",
+      "Huwag gumamit ng init, mainit na paligo o malalim na masahe sa unang 48 oras. Puwede nitong dagdagan ang pagdurugo at maging sanhi ng pagtigas ng kalamnan.",
+      "Huwag tusukin o pigain ang bukol ng pasa."
+    ],
+    "help_text": "Magpatingin kung may alinman sa mga sumusunod:",
+    "help": [
+      "Matinding sakit sa buto malapit sa leeg, buto sa likod ng balikat o buto ng itaas na braso na posibleng bali.",
+      "Hindi maitaas o maiikot ang braso, o may kakaibang hugis ang balikat.",
+      "Matigas, masakit at mabilis lumaking bukol sa ilalim ng balat.",
+      "Pamamanhid, tusok-tusok na pakiramdam o panghihina ng braso o kamay.",
+      "Pasa na walang malinaw na sanhi o hindi kumukupas makalipas ang 1 hanggang 2 linggo.",
+      "Humingi ng payo ng doktor kung umiinom ng gamot na pampalabnaw ng dugo."
+    ]
+  },
+  "shoulders-and-arms--shoulder-swelling": {
+    "description": "Pamamaga ng balikat dahil sa naipong likido o iritasyon sa kasukasuan, mga supot ng likido na nagsisilbing unan, litid o kalamnan sa paligid. Puwede itong mangyari dahil sa pagkakatama, labis na paggamit, o sakit tulad ng bursitis, tendinitis o arthritis.",
+    "summary": "Pamamaga ng paligid ng balikat dahil sa likido o iritasyon.",
+    "symptoms": [
+      "Namamaga ang harap, itaas o labas ng balikat kumpara sa kabilang balikat.",
+      "Masikip, masakit o kumikirot ang paligid ng kasukasuan.",
+      "Mainit o bahagyang namumula ang bahagi.",
+      "Matigas o mahirap igalaw ang braso pataas o sa likod.",
+      "Kirot na mas nararamdaman sa gabi."
+    ],
+    "causes": [
+      "Bahagyang pagkakatama, pilay o pagkaunat ng kalamnan.",
+      "Labis na paggamit ng balikat na nakakaapekto sa litid o mga supot ng likido.",
+      "Kagat ng insekto o iritasyon ng balat.",
+      "Paglala ng arthritis.",
+      "Impeksyon sa kasukasuan o namuong dugo, na bihira ngunit kailangang agarang gamutin."
+    ],
+    "steps": [
+      {
+        "title": "Ipahinga ang balikat",
+        "body": "Itigil muna ang paulit-ulit na pag-angat ng braso, pagbubuhat o sports na nagpapalala ng sakit."
+      },
+      {
+        "title": "Cold compress",
+        "body": "Balutin ang ice pack o cold gel pack sa malinis na tuwalya at ilagay sa namamagang balikat nang 15 hanggang 20 minuto kada 2 hanggang 3 oras sa unang 24 hanggang 48 oras."
+      },
+      {
+        "title": "Suportahan habang nagpapahinga",
+        "body": "Bahagyang ihilig ang katawan at suportahan ng mga unan ang itaas na bahagi ng katawan at braso upang makatulong sa pagdaloy ng likido."
+      },
+      {
+        "title": "Dahan-dahang igalaw",
+        "body": "Kapag humupa ang matinding kirot, marahang igalaw ang nakalaylay na braso sa maliliit na bilog nang hindi pinipilit ang balikat."
+      },
+      {
+        "title": "Magtanong tungkol sa gamot",
+        "body": "Ayon sa gabay, ang gamot na pampabawas ng pamamaga tulad ng ibuprofen o naproxen ay maaaring makatulong kung ligtas ito sa tao."
+      },
+      {
+        "title": "",
+        "body": "Alisin ang masisikip na manggas, relo, pulseras o singsing kung umaabot ang pamamaga sa braso. Bantayan ang lumalawak na pamumula, pag-init o pulang guhit."
+      }
+    ],
+    "avoid": [
+      "Huwag lagyan ng init ang bagong namamaga, mainit o bagong napinsalang balikat sa unang 48 oras.",
+      "Huwag direktang ilapat ang yelo sa balat nang walang tuwalya.",
+      "Huwag balutan nang mahigpit ang itaas ng dibdib o kilikili kung saan dumadaan ang mahahalagang ugat.",
+      "Huwag ipilit ang ehersisyo kung may matalim o matinding kirot."
+    ],
+    "help_text": "Magpatingin agad, o humingi ng emergency help kung may mapanganib na sintomas:",
+    "help": [
+      "Mainit, matingkad na pula, sobrang sakit at namamagang balikat na may lagnat o panginginig (posibleng impeksyon sa kasukasuan).",
+      "Pamamaga pagkatapos ng malakas na pagkahulog o tama, o kung posibleng naalis sa puwesto ang kasukasuan o nabali ang buto.",
+      "Pamamaga sa buong braso na may asul o maputlang balat, paninikip o pamamanhid.",
+      "Pamamaga o sakit ng kaliwang balikat na may paninikip ng dibdib, hirap huminga o pagpapawis.",
+      "Pamamaga na hindi nawawala o lumalala matapos ang 3 hanggang 5 araw ng pag-aalaga."
+    ]
+  },
+  "nose--minor-cuts-or-scratches-nose": {
+    "description": "Mababaw na gasgas o maliit na hiwa sa labas ng ilong o gilid ng butas nito. Manipis ang balat ng ilong at marami itong maliliit na ugat ng dugo, kaya maaaring dumugo kahit maliit ang sugat. Karaniwang mabilis gumaling kung malinis at hindi natutuyo ang sugat.",
+    "summary": "Maliit na hiwa o gasgas sa balat ng ilong.",
+    "symptoms": [
+      "Mababaw na gasgas o maliit na hiwa sa balat ng ilong.",
+      "Kaunti hanggang katamtamang pagdurugo.",
+      "Hapdi o sakit sa bahagi ng sugat.",
+      "Bahagyang pamumula at pamamaga sa gilid ng gasgas."
+    ],
+    "causes": [
+      "Gasgas mula sa kuko o matalim na gilid ng salamin sa mata.",
+      "Bahagyang pagkahulog, pagkagasgas sa magaspang na bagay o pagkakatama sa sports.",
+      "Tuyong balat sa paligid ng butas ng ilong dahil sa madalas na pagpupunas kapag may sipon.",
+      "Maliit na gasgas mula sa alagang hayop."
+    ],
+    "steps": [
+      {
+        "title": "Hugasan ang kamay",
+        "body": "Hugasan nang mabuti gamit ang sabon at tubig. Magsuot ng disposable gloves kung mayroon bago hawakan ang sugat."
+      },
+      {
+        "title": "Patigilin ang dugo",
+        "body": "Diinan nang marahan ngunit maayos ang hiwa gamit ang sterile na gauze o malinis na telang hindi naghihimulmol sa loob ng 5 hanggang 10 minuto hanggang tumigil ang dugo."
+      },
+      {
+        "title": "Linisin nang marahan",
+        "body": "Banlawan ang balat sa paligid at ibabaw ng sugat gamit ang malamig-lamig o maligamgam na tubig at banayad na sabon. Iwasang pumasok ang sabon at tubig sa mata at butas ng ilong."
+      },
+      {
+        "title": "Panatilihing protektado",
+        "body": "Ayon sa gabay, maglagay ng manipis na plain petroleum jelly o antibiotic ointment para hindi matuyo at mabawasan ang peklat. Kung kailangan, takpan ng maliit na sterile na bandage para hindi madumihan."
+      },
+      {
+        "title": "Panatilihing malinis",
+        "body": "Hugasan nang marahan minsan bawat araw at muling lagyan ng petroleum jelly hanggang gumaling."
+      }
+    ],
+    "avoid": [
+      "Huwag gumamit ng matapang na panlinis tulad ng hydrogen peroxide o rubbing alcohol dahil nakaka-irita ang mga ito at nagpapabagal ng paghihilom.",
+      "Huwag kutkutin ang langib. Puwedeng dumugo ulit o magpeklat.",
+      "Huwag diinan nang malakas ang tulay ng ilong kung may posibilidad na bali ito."
+    ],
+    "help_text": "Magpatingin agad kung:",
+    "help": [
+      "Tuloy-tuloy ang pagdurugo pagkatapos ng 10 hanggang 15 minutong pagdiin.",
+      "Malalim o nakabuka ang hiwa, tumatawid sa gilid ng butas ng ilong o nakikita ang puting cartilage ng ilong.",
+      "Hindi maalis sa pagbanlaw ang dumi, graba o salamin.",
+      "Galing sa kagat ng hayop o tao, o sa marumi o kalawangin na bagay.",
+      "May lumalawak na pamumula, pamamaga, init, nana o lagnat na palatandaan ng impeksyon."
+    ]
+  },
+  "eyes--eye-redness": {
+    "description": "Namumula ang mata kapag lumaki o nairita ang maliliit na ugat ng dugo sa puting bahagi nito, o may maliit na ugat na pumutok sa ilalim ng malinaw na sapin sa mata. Ang pamumula na walang sakit ay madalas dahil sa tuyong mata, allergy o pagod. Kapag may sakit o pagbabago sa paningin, posibleng may malalang pamamaga o impeksyon.",
+    "summary": "Pamumula ng mata dahil sa iritasyon o maliliit na ugat ng dugo.",
+    "symptoms": [
+      "Kulay rosas, matingkad na pula o maraming pulang guhit sa isa o dalawang mata.",
+      "Bahagyang kati, hapdi, pagkatuyo o pakiramdam na may gasgas.",
+      "Pagluluha o kaunting muta sa pilikmata pagkagising.",
+      "Pagod, mabigat o masakit ang paligid ng mata.",
+      "Matingkad na pulang bahagi sa puti ng mata na walang sakit o muta kapag may maliit na ugat na pumutok."
+    ],
+    "causes": [
+      "Tuyong mata mula sa matagal na paggamit ng screen, aircon, hangin o usok.",
+      "Allergy sa pollen, balahibo ng hayop, alikabok o makeup.",
+      "Bahagyang impeksyon sa mata (pink eye) mula sa virus o bacteria.",
+      "Sobrang tagal na paggamit ng contact lenses, maruming lenses o iritasyon.",
+      "Kulang sa tulog, alak o paglangoy sa pool na may chlorine.",
+      "Maliit na ugat na pumutok dahil sa pag-ubo, pagbahing, pag-iri o pagkuskos ng mata."
+    ],
+    "steps": [
+      {
+        "title": "Alisin ang contact lenses at makeup",
+        "body": "Alisin agad ang contact lenses at gumamit muna ng salamin sa mata hanggang mawala ang pamumula. Hugasan nang marahan ang makeup sa paligid ng mata gamit ang banayad na panlinis at maligamgam na tubig."
+      },
+      {
+        "title": "Banlawan ang mata",
+        "body": "Banlawan nang marahan gamit ang sterile saline solution o malinis na maligamgam na tubig para maalis ang alikabok, chlorine o sanhi ng allergy."
+      },
+      {
+        "title": "Mag-compress",
+        "body": "Ilagay ang malinis at malamig na compress sa nakapikit na mata nang 10 hanggang 15 minuto para sa kati o iritasyon. Gumamit naman ng mainit-init na basang compress kung may tuyong muta o posibleng baradong oil glands sa talukap."
+      },
+      {
+        "title": "Para sa tuyong mata",
+        "body": "Ayon sa gabay, gumamit ng artificial tears na walang preservative nang 3 hanggang 4 na beses sa isang araw para sa pagkatuyo at iritasyon."
+      },
+      {
+        "title": "Ipahinga at iwasang makahawa",
+        "body": "Bawasan ang liwanag ng screen, magpahinga nang madalas, maghugas ng kamay at huwag maghiraman ng tuwalya o punda kung posibleng nakakahawa ang pink eye."
+      }
+    ],
+    "avoid": [
+      "Huwag kuskusin ang mata dahil lumalala ang pamamaga at maaaring kumalat ang impeksyon sa kabilang mata.",
+      "Huwag sobrahan ang eye drops para pampaputi o pampawala ng pula dahil puwedeng bumalik ang pamumula at matakpan ang mas malalang problema.",
+      "Huwag magsuot ng contact lenses o gumamit ng makeup habang namumula o naiirita ang mata.",
+      "Huwag gumamit ng luma, expired o iniresetang eye drops ng ibang tao."
+    ],
+    "help_text": "Magpatingin agad sa doktor ng mata kung may pamumula at alinman sa mga sumusunod:",
+    "help": [
+      "Katamtaman hanggang matinding sakit ng mata, sakit ng ulo o pagduduwal.",
+      "Malabo o humihinang paningin, o nakakakita ng kulay bahaghari sa paligid ng ilaw.",
+      "Sobrang sakit o pagiging sensitibo sa liwanag.",
+      "Makapal na dilaw, berde o parang nanang muta na nagpapadikit sa pilikmata.",
+      "Pamumula matapos matamaan ang mata, matalsikan ng kemikal o tamaan ng mabilis na bagay.",
+      "Pamumula na lumalala o hindi gumagaling pagkatapos ng 24 hanggang 48 oras."
+    ]
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "bodyParts": {
+    "head": [
+      "head",
+      "scalp",
+      "ulo"
+    ],
+    "face": [
+      "face",
+      "facial",
+      "mukha"
+    ],
+    "eyes": [
+      "eye",
+      "eyes",
+      "mata"
+    ],
+    "ears": [
+      "ear",
+      "ears",
+      "tainga",
+      "tenga"
+    ],
+    "nose": [
+      "nose",
+      "ilong",
+      "nostril"
+    ],
+    "mouth-and-teeth": [
+      "mouth",
+      "teeth",
+      "tooth",
+      "lip",
+      "lips",
+      "tongue",
+      "gum",
+      "gums",
+      "bibig",
+      "ngipin",
+      "labi",
+      "dila"
+    ],
+    "neck": [
+      "neck",
+      "leeg"
+    ],
+    "shoulders-and-arms": [
+      "shoulder",
+      "arm",
+      "arms",
+      "balikat",
+      "braso",
+      "shoulders",
+      "elbow",
+      "elbows",
+      "forearm",
+      "upper arm",
+      "siko"
+    ],
+    "chest": [
+      "chest",
+      "dibdib"
+    ],
+    "stomach": [
+      "stomach",
+      "abdomen",
+      "tummy",
+      "tiyan",
+      "sikmura"
+    ],
+    "back": [
+      "back",
+      "likod",
+      "spine"
+    ],
+    "hands-and-fingers": [
+      "hand",
+      "hands",
+      "finger",
+      "fingers",
+      "kamay",
+      "daliri sa kamay",
+      "thumb",
+      "thumbs",
+      "palm",
+      "palms",
+      "knuckle",
+      "knuckles"
+    ],
+    "wrists": [
+      "wrist",
+      "wrists",
+      "pulso"
+    ],
+    "legs": [
+      "leg",
+      "legs",
+      "knee",
+      "shin",
+      "calf",
+      "hamstring",
+      "binti",
+      "tuhod",
+      "knees",
+      "thigh",
+      "thighs",
+      "calves",
+      "shins",
+      "hita"
+    ],
+    "ankles": [
+      "ankle",
+      "ankles",
+      "bukong bukong",
+      "bukung bukong"
+    ],
+    "feet-and-toes": [
+      "foot",
+      "feet",
+      "toe",
+      "toes",
+      "paa",
+      "sakong",
+      "daliri sa paa",
+      "heel",
+      "heels",
+      "sole",
+      "talampakan"
+    ]
+  },
+  "bodyPartNames": {
+    "head": "head",
+    "face": "face",
+    "eyes": "eye",
+    "ears": "ear",
+    "nose": "nose",
+    "mouth-and-teeth": "mouth or teeth",
+    "neck": "neck",
+    "shoulders-and-arms": "shoulder or arm",
+    "chest": "chest",
+    "stomach": "stomach",
+    "back": "back",
+    "hands-and-fingers": "hand or finger",
+    "wrists": "wrist",
+    "legs": "leg or knee",
+    "ankles": "ankle",
+    "feet-and-toes": "foot or toe"
+  },
+  "injuryTypes": {
+    "cut": [
+      "cut",
+      "cuts",
+      "laceration",
+      "lacerations",
+      "hiwa",
+      "nahiwa",
+      "nasugatan",
+      "nasugatan ako",
+      "wound",
+      "wounds",
+      "sugat",
+      "nasugat",
+      "lacerated",
+      "gash",
+      "sliced",
+      "slice",
+      "cutting",
+      "cutted",
+      "cut myself",
+      "nicked"
+    ],
+    "scrape": [
+      "scrape",
+      "scrapes",
+      "scraped",
+      "abrasion",
+      "abrasions",
+      "scratch",
+      "scratches",
+      "gasgas",
+      "galos",
+      "nagagasgas",
+      "scratched",
+      "scratching",
+      "graze",
+      "grazed",
+      "skin scrape"
+    ],
+    "sprain": [
+      "sprain",
+      "sprains",
+      "sprained",
+      "pilay",
+      "napilay",
+      "natapilok",
+      "twisted",
+      "twist",
+      "tapilok",
+      "rolled ankle",
+      "rolled my ankle",
+      "twisted my ankle"
+    ],
+    "strain": [
+      "strain",
+      "strains",
+      "strained",
+      "pulled muscle",
+      "muscle strain",
+      "soreness",
+      "sore muscle",
+      "overstretched"
+    ],
+    "bruise": [
+      "bruise",
+      "bruises",
+      "bruised",
+      "contusion",
+      "contusions",
+      "pasa",
+      "nagkapasa",
+      "bruising",
+      "discoloration",
+      "black and blue",
+      "blue mark"
+    ],
+    "burn": [
+      "burn",
+      "burns",
+      "burned",
+      "burnt",
+      "paso",
+      "napaso",
+      "scald",
+      "scalded"
+    ],
+    "blister": [
+      "blister",
+      "blisters",
+      "paltos"
+    ],
+    "swelling": [
+      "swelling",
+      "swollen",
+      "namamaga",
+      "pamamaga",
+      "maga",
+      "bukol",
+      "bump",
+      "puffy",
+      "puffed",
+      "swell",
+      "swelled",
+      "swollen skin",
+      "swollen up"
+    ],
+    "fracture": [
+      "fracture",
+      "fractures",
+      "broken bone",
+      "bali",
+      "nabali"
+    ],
+    "dislocation": [
+      "dislocation",
+      "dislocated"
+    ],
+    "irritation": [
+      "irritation",
+      "irritated",
+      "mahapdi"
+    ],
+    "bleeding": [
+      "bleeding",
+      "dumudugo",
+      "dugo",
+      "pagdurugo"
+    ],
+    "redness": [
+      "redness",
+      "red eye",
+      "namumula"
+    ],
+    "tenderness": [
+      "tenderness",
+      "tender",
+      "tender to touch"
+    ],
+    "foreign object": [
+      "foreign object",
+      "dust",
+      "alikabok",
+      "may pumasok"
+    ],
+    "concussion": [
+      "concussion",
+      "concussed",
+      "pagkakalog ng utak"
+    ],
+    "facial trauma": [
+      "facial trauma",
+      "face trauma",
+      "facial injury"
+    ],
+    "eye injury": [
+      "eye injury",
+      "eye injuries",
+      "injured eye"
+    ],
+    "chemical exposure": [
+      "chemical exposure",
+      "chemical splash",
+      "chemical in eye"
+    ],
+    "nosebleed": [
+      "nosebleed",
+      "nose bleed",
+      "nosebleeds",
+      "balinong",
+      "dumudugo ang ilong"
+    ],
+    "broken nose": [
+      "broken nose",
+      "nasal fracture",
+      "bali ang ilong"
+    ],
+    "gum injury": [
+      "gum injury",
+      "gum injuries",
+      "injured gums",
+      "sugat sa gilagid"
+    ],
+    "knocked out tooth": [
+      "knocked out tooth",
+      "knocked out teeth",
+      "tooth knocked out",
+      "natanggal na ngipin"
+    ],
+    "neck stiffness": [
+      "neck stiffness",
+      "stiff neck",
+      "naninigas na leeg"
+    ],
+    "neck injury": [
+      "neck injury",
+      "injured neck"
+    ],
+    "swallowing object": [
+      "swallowing non food objects",
+      "swallowed object",
+      "swallowed something",
+      "nakalunok ng bagay"
+    ],
+    "choking": [
+      "choking",
+      "choked",
+      "nabulunan",
+      "nasasakal"
+    ],
+    "stomachache": [
+      "stomachache",
+      "stomach ache",
+      "stomach pain",
+      "masakit ang tiyan",
+      "sakit ng tiyan"
+    ],
+    "vomiting": [
+      "vomiting",
+      "vomit",
+      "vomited",
+      "sumuka",
+      "nagsusuka"
+    ],
+    "muscle spasm": [
+      "muscle spasm",
+      "muscle spasms",
+      "back spasm",
+      "pulikat",
+      "cramp",
+      "cramps"
+    ],
+    "spinal trauma": [
+      "spinal trauma",
+      "spinal injury",
+      "spine injury"
+    ],
+    "rib impact": [
+      "rib impact",
+      "rib injury",
+      "spine impact"
+    ],
+    "pinched fingers": [
+      "pinched fingers",
+      "pinched finger",
+      "naipit ang daliri"
+    ],
+    "torn toenail": [
+      "torn toenail",
+      "torn nail",
+      "napunit ang kuko sa paa"
+    ],
+    "stubbed toe": [
+      "stubbed toe",
+      "stubbed my toe",
+      "stub my toe"
+    ],
+    "pinched foot": [
+      "pinched foot",
+      "naipit ang paa"
+    ]
+  }
+}

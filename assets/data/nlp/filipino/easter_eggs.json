@@ -1,0 +1,25 @@
+{
+  "enabled": true,
+  "names": [
+    "Isha",
+    "Isha May",
+    "Yazuka",
+    "Yazu",
+    "Crisha",
+    "Crisha May",
+    "May"
+  ],
+  "responses": [
+    "Isa siyang espesyal na babae sa buhay ng isa sa mga developer ng AidWise.",
+    "May espesyal siyang lugar sa puso ng isa sa mga gumawa sa akin.",
+    "First aid lang dapat ang alam ko, pero gumawa ng exception ang developer ko para sa kanya.",
+    "Isa siya sa mga taong hindi kayang palitan ng developer ko.",
+    "Uy, nahanap mo ang sikreto! Espesyal siya sa isa sa mga gumawa sa akin.",
+    "Limitado man ang kaalaman ko, alam kong mahalaga siya sa developer ko.",
+    "Hindi siya tungkol sa first aid, pero espesyal siyang bahagi ng memory ko.",
+    "May maliit na bahagi ng memory ko na inilaan ng developer ko para sa kanya.",
+    "Isa siya sa mga taong nagpapangiti sa developer ko.",
+    "Sikreto lang natin, ha? Espesyal siya sa puso ng developer ko. 🤫"
+  ],
+  "message": "Ay, may munting mensahe pala mula sa mahal mo:\n\nInar aro taka, siren 💜"
+}

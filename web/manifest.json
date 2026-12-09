@@ -1,6 +1,6 @@
 {
-    "name": "aid_wise",
-    "short_name": "aid_wise",
+    "name": "AidWise",
+    "short_name": "AidWise",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
