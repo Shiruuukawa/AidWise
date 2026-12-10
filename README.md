@@ -1,10 +1,12 @@
-# AidWise
+<h1 align="center">AidWise</h1>
 
-First-aid guidance for students of the City College of Tagaytay (CCT).
+<h3 align="center">First-aid guidance for students of the City College of Tagaytay (CCT).</h3>
 
-AidWise is a mobile application for learning basic first aid, finding guidance for common injuries, and accessing campus medical assistance. Built with Flutter, it provides offline first-aid guides and a conversational assistant.
-
-[Website](https://shiruuukawa.github.io/AidWise-WEB-/) · [Download for Android](https://github.com/Shiruuukawa/AidWise-First-Aid-Guide-Mobile-Application-/releases)
+<h4 align="center">AidWise is a mobile application for learning basic first aid, finding guidance for common injuries, and accessing campus medical assistance. Built with Flutter, it provides offline first-aid guides and a conversational assistant.</h4>
+<p align="center">
+  <a href="https://shiruuukawa.github.io/AidWise-WEB-/">Official Website</a> •
+   <a href="https://github.com/Shiruuukawa/AidWise/releases">Download for Android</a>
+</p>
 
 ## Preview
 
