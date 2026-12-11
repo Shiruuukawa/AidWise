@@ -8,7 +8,7 @@ import '../core/theme.dart';
 import '../core/widgets.dart';
 import '../data/app_state.dart';
 import '../data/project_links.dart';
-import '../data/update_service.dart';
+import 'update_dialog.dart';
 import 'about_screen.dart';
 import 'chat_screen.dart';
 
@@ -147,75 +147,11 @@ class SettingsScreen extends StatelessWidget {
     }
   }
 
-  Future<void> _checkUpdates(BuildContext context) async {
-    final state = AppState.instance;
-    final check = UpdateService.check();
-    final openReleases = await showDialog<bool>(
-      context: context,
-      barrierDismissible: false,
-      builder: (dialogContext) => FutureBuilder<UpdateResult>(
-        future: check,
-        builder: (context, snapshot) {
-          final result = snapshot.data;
-          if (result == null) {
-            return AlertDialog(
-              title: Text(
-                state.tr('Checking for updates', 'Naghahanap ng update'),
-              ),
-              content: const Row(
-                children: [
-                  CircularProgressIndicator(),
-                  SizedBox(width: 16),
-                  Expanded(child: Text('GitHub…')),
-                ],
-              ),
-            );
-          }
-          final message = switch (result.status) {
-            UpdateStatus.available => state.tr(
-              'A newer release (${result.version}) is available. You have v$kAppVersion.',
-              'May bagong release (${result.version}). Ang gamit mo ay v$kAppVersion.',
-            ),
-            UpdateStatus.current => state.tr(
-              'No newer stable release found. You have v$kAppVersion. Latest GitHub release: ${result.version}.',
-              'Walang mas bagong stable release. Gamit mo ang v$kAppVersion. Pinakabagong release: ${result.version}.',
-            ),
-            UpdateStatus.none => state.tr(
-              'No public stable release found. The repository may be unavailable. Check GitHub Releases.',
-              'Walang nakitang public stable release. Posibleng hindi available ang repository. Tingnan ang GitHub Releases.',
-            ),
-            UpdateStatus.invalidTag => state.tr(
-              'The release tag is not a supported version number. Check GitHub Releases manually.',
-              'Hindi suportado ang format ng release tag. Tingnan ang GitHub Releases.',
-            ),
-            UpdateStatus.unavailable => state.tr(
-              'Could not check for updates. Check your connection or try again later.',
-              'Hindi nasuri ang update. Tingnan ang internet connection o subukan ulit.',
-            ),
-          };
-          return AlertDialog(
-            title: Text(
-              state.tr('Check for updates', 'Tingnan kung may update'),
-            ),
-            content: Text(message),
-            actions: [
-              TextButton(
-                onPressed: () => Navigator.pop(dialogContext, true),
-                child: Text(state.tr('View releases', 'Tingnan ang releases')),
-              ),
-              TextButton(
-                onPressed: () => Navigator.pop(dialogContext, false),
-                child: Text(state.tr('Close', 'Isara')),
-              ),
-            ],
-          );
-        },
-      ),
-    );
-    if (openReleases == true && context.mounted) {
-      await _external(context, 'GitHub Releases', aidWiseReleases);
-    }
-  }
+  Future<void> _checkUpdates(BuildContext context) => showDialog<void>(
+    context: context,
+    barrierDismissible: false,
+    builder: (_) => const UpdateDialog(),
+  );
 
   String _themeLabel(ThemeMode mode) => switch (mode) {
     ThemeMode.system => 'Automatic (device)',

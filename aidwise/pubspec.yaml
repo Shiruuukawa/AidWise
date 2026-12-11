@@ -1,7 +1,7 @@
 name: aid_wise
 description: An offline first-aid guide and NLP-based conversational assistant designed for City College of Tagaytay students.
 publish_to: 'none'
-version: 1.1.5+6
+version: 1.1.6+7
 
 environment:
   sdk: ^3.14.0
@@ -34,4 +34,4 @@ flutter:
     - assets/sounds/
 
 homepage: https://github.com/Shiruuukawa/AidWise-WEB-
-repository: https://github.com/Shiruuukawa/AidWise-First-Aid-Guide-Mobile-Application-
+repository: https://github.com/Shiruuukawa/AidWise

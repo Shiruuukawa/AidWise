@@ -366,7 +366,7 @@ void main() {
       'Anong version nitong app?',
     ]) {
       final result = ask(prompt);
-      expect(result.text, contains('1.1.5'));
+      expect(result.text, contains('1.1.6'));
       expect(result.text, isNot(contains('Settings displays')));
       expect(result.links, contains('releases'));
     }
@@ -577,7 +577,12 @@ void main() {
       ],
     );
     expect(next.guideId, 'shoulders-and-arms--arm-bruises-contusion');
-    expect(next.text, contains('her'));
+    expect(
+      AssistantLanguage.clinical['concern_female']!.any(
+        (opening) => next.text.startsWith(opening),
+      ),
+      isTrue,
+    );
     expect(ask('My friend hurt his arm').text, contains('his arm'));
     expect(ask('My classmate hurt an arm').text, contains('his arm'));
     expect(ask('My arm hurts').text, contains('your arm'));

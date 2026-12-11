@@ -128,6 +128,14 @@ class PrivacyScreen extends StatelessWidget {
             ),
             style: AppText.body(context, 14.5, height: 1.5),
           ),
+          SizedBox(height: context.u(14)),
+          Text(
+            AppState.instance.tr(
+              'When you check for updates, AidWise contacts GitHub to retrieve public release information. If you approve an update, the APK is downloaded to temporary app storage and verified before Android opens the installer. Your chats and saved guides are not included in these requests.',
+              'Kapag nag-check ka ng update, kumokonekta ang AidWise sa GitHub para kunin ang public release information. Kapag inaprubahan mo ang update, dina-download at vine-verify ang APK sa pansamantalang storage bago buksan ang Android installer. Hindi kasama sa mga request na ito ang chats at saved guides mo.',
+            ),
+            style: AppText.body(context, 14.5, height: 1.5),
+          ),
           SizedBox(height: context.u(20)),
           InfoBox(
             title: appLabel(context, 'Your choice'),
