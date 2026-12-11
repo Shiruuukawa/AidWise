@@ -59,13 +59,13 @@ An internet connection is required to check for updates.
 
 ## Getting started
 
-Download the Android APK from [Releases](https://github.com/Shiruuukawa/AidWise-First-Aid-Guide-Mobile-Application-/releases).
+Download the Android APK from [Releases](https://github.com/Shiruuukawa/AidWise/releases).
 
 To run from source, install Flutter and the Android SDK, then run:
 
 ```bash
-git clone https://github.com/Shiruuukawa/AidWise-First-Aid-Guide-Mobile-Application-.git
-cd AidWise-First-Aid-Guide-Mobile-Application-/aidwise
+git clone https://github.com/Shiruuukawa/AidWise.git
+cd AidWise/aidwise
 flutter pub get
 flutter run --profile
 ```
