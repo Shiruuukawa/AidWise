@@ -61,6 +61,18 @@ An internet connection is required to check for updates.
 
 Download the Android APK from [Releases](https://github.com/Shiruuukawa/AidWise/releases).
 
+
+### Google Play Protect
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Shiruuukawa/AidWise/main/docs/screenshots/playprotect.jpg" width="280" alt="Google Play Protect prompt">
+</p>
+
+If Google Play Protect displays an "App scan recommended"
+prompt, select **Scan app** before proceeding.
+If you have verified the APK and trust the official
+download source, you may select **Install without scanning**
+to continue the installation.
+
 To run from source, install Flutter and the Android SDK, then run:
 
 ```bash
